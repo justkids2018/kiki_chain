@@ -18,11 +18,11 @@ description: 学习卡片词条与角色阵容设计技能。用于为新场景/
 
 按以下顺序读取，全部以这些文件为准，**不得脑补**：
 
-1. `kiki_web/docs/card-generation/card-promp-rule/RULES.md` —— 全局硬约束 §1
-2. `kiki_web/docs/card-generation/card-promp-rule/scene-presets/scene_<NN>_*.md` —— 当前场景背景与禁忌
-3. `kiki_web/docs/card-generation/card-promp-rule/components/CHARACTER_CAST.md` —— **角色阵容（Mimi/Yuki/Kiki/Jack）**
-4. `kiki_web/docs/card-generation/card-promp-rule/CARD_PROMPT_SCHEMA.md` —— 卡片 8 章节 Markdown 模板
-5. `kiki_web/docs/card-generation/scene-info/scene_<NN>_*/kik_*_*/` —— 同场景已存在的兄弟卡（用于去重比对）
+1. `kiki_flutter/docs/card-generation/card-promp-rule/RULES.md` —— 全局硬约束 §1
+2. `kiki_flutter/docs/card-generation/card-promp-rule/scene-presets/scene_<NN>_*.md` —— 当前场景背景与禁忌
+3. `kiki_flutter/docs/card-generation/card-promp-rule/components/CHARACTER_CAST.md` —— **角色阵容（Mimi/Yuki/Kiki/Jack）**
+4. `kiki_flutter/docs/card-generation/card-promp-rule/CARD_PROMPT_SCHEMA.md` —— 卡片 8 章节 Markdown 模板
+5. `kiki_flutter/docs/card-generation/scene-info/scene_<NN>_*/kik_*_*/` —— 同场景已存在的兄弟卡（用于去重比对）
 
 > 任何冲突时：RULES > scene-preset > CHARACTER_CAST > 兄弟卡现状。
 
@@ -96,7 +96,7 @@ import re, pathlib, collections, itertools
 
 # 修改 SCENE 与 CARDS_DIR 为当前场景路径
 SCENE = "scene_01_晨光乐趣"
-SCENE_DIR = pathlib.Path(f"kiki_web/docs/card-generation/scene-info/{SCENE}")
+SCENE_DIR = pathlib.Path(f"kiki_flutter/docs/card-generation/scene-info/{SCENE}")
 
 VOCAB_LINE = re.compile(r"^-\s*\[[^\]]+\]\s*/\s*([^/]+?)\s*/\s*([^(\n]+?)(?:\s*\(|$)", re.MULTILINE)
 
@@ -231,7 +231,7 @@ Mimi 单独                    ← 仅静物展示卡，需审核
                    ⑤ VI 箭头映射
                    （+ VII 角色出场，如组合变化）
 6. 跑脚本       → 上方去重脚本，必须 exit 0
-7. 更新索引     → kiki_web/docs/card-generation/scenes/<scene>/index.json
+7. 更新索引     → kiki_flutter/docs/card-generation/scenes/<scene>/index.json
 8. 交接         → 转给 just-card-image-generation-workflow
 ```
 
@@ -272,6 +272,6 @@ Mimi 单独                    ← 仅静物展示卡，需审核
 
 - 角色英文名：`Mimi` / `Yuki` / `Kiki` / `Jack`
 - 在英文 prompt 中：`Mimi the white cat`、`Yuki, the 10-year-old elder sister with long flowing hair`、`Kiki, the 4-year-old little sister with twin pigtails`、`Jack, the 7-year-old cheerful neighbor boy with a baseball cap`
-- 项目代号 `kiki_chain` / `kiki_web` 是品牌，不是角色
+- 项目代号 `kiki_chain` / `kiki_flutter` 是品牌，不是角色
 - 单场景 Jack 总出场建议：12 卡中 5-7 张
 - 任何冲突优先级：RULES > scene-preset > CHARACTER_CAST > 兄弟卡

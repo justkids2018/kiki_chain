@@ -12,10 +12,10 @@ Kiki Chain 当前服务于 **Hi Kiki**：一个面向儿童启蒙阶段的场景
 
 ```text
 kiki_chain/
-├── kiki_web/           # Flutter 移动端 App，Android / iOS
+├── kiki_flutter/           # Flutter 移动端 App，Android / iOS
 ├── kiki_server/        # Rust 后端 API 服务
 ├── kiki_admin/         # Vue 3 管理后台
-├── kiki_product_html/  # 产品官网与下载页静态站
+├── kiki_product_site/  # 产品官网与下载页静态站
 ├── docs/               # 项目级共享文档、API、架构、部署文档
 ├── nginx/              # 生产反向代理配置
 ├── scripts/            # 本地开发、发布部署脚本
@@ -26,10 +26,10 @@ kiki_chain/
 
 | 子系统 | 目录 | 职责 | 主要技术 |
 |---|---|---|---|
-| 移动端 App | `kiki_web/` | 儿童学习端，负责场景学习、卡片互动、语音、笔顺、学习记录、更新提示 | Flutter, GetX, Dio, cached_network_image |
+| 移动端 App | `kiki_flutter/` | 儿童学习端，负责场景学习、卡片互动、语音、笔顺、学习记录、更新提示 | Flutter, GetX, Dio, cached_network_image |
 | 后端 API | `kiki_server/` | 认证、用户、场景、卡片、资源、管理后台接口 | Rust, Axum, Tokio, SQLx, PostgreSQL |
 | 管理后台 | `kiki_admin/` | 内容运营与管理，包含场景、物品、热区、用户、统计等 | Vue 3, Vite, TypeScript, Element Plus, Pinia |
-| 产品静态站 | `kiki_product_html/` | 品牌页、Hi Kiki 下载页、版本 JSON 与静态资源 | HTML, CSS, GitHub Actions 静态发布 |
+| 产品静态站 | `kiki_product_site/` | 品牌页、Hi Kiki 下载页、版本 JSON 与静态资源 | HTML, CSS, GitHub Actions 静态发布 |
 | 部署层 | `docker-compose.prod.yml`, `nginx/` | 后端、管理后台、数据库、Nginx、证书续期 | Docker Compose, Nginx, Certbot |
 
 ---
@@ -38,7 +38,7 @@ kiki_chain/
 
 ### 1. App 端技术方案
 
-`kiki_web` 是 Flutter App，主要面向 Android 和 iOS。
+`kiki_flutter` 是 Flutter App，主要面向 Android 和 iOS。
 
 核心选择：
 
@@ -47,12 +47,12 @@ kiki_chain/
 - **图片加载**：统一使用带缓存的图片组件，降低学习卡片和场景图加载抖动。
 - **本地存储**：shared_preferences、flutter_secure_storage、get_storage 保存轻量配置、认证和本地状态。
 - **学习交互**：学习卡片、互动图片、热区点击、音频播放、笔顺动画等由 Flutter UI 层实现。
-- **资源与发布**：App icon、启动图、音频、场景 JSON、字体和配置统一放在 `kiki_web/assets/` 和 `kiki_web/config/`。
+- **资源与发布**：App icon、启动图、音频、场景 JSON、字体和配置统一放在 `kiki_flutter/assets/` 和 `kiki_flutter/config/`。
 
 架构规则见：
 
-- [kiki_web Flutter 简化 DDD 架构](docs/architecture/kiki_web_flutter_simplified_ddd_architecture.md)
-- [kiki_web Flutter 简化 DDD 实施指南](docs/architecture/kiki_web_flutter_simplified_ddd_implementation_guide.md)
+- [kiki_flutter Flutter 简化 DDD 架构](docs/architecture/kiki_flutter_flutter_simplified_ddd_architecture.md)
+- [kiki_flutter Flutter 简化 DDD 实施指南](docs/architecture/kiki_flutter_flutter_simplified_ddd_implementation_guide.md)
 
 App 端主要分层：
 
@@ -102,7 +102,7 @@ utils         -> 无业务耦合工具
 
 ### 4. 产品静态站技术方案
 
-`kiki_product_html` 是无需构建的静态站：
+`kiki_product_site` 是无需构建的静态站：
 
 - `all/`：奇思蔓想品牌与产品总览页。
 - `hikiki/`：Hi Kiki 下载页和版本信息。
@@ -127,7 +127,7 @@ utils         -> 无业务耦合工具
 ### 启动移动端 App
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 flutter pub get
 flutter run
 ```
@@ -135,7 +135,7 @@ flutter run
 常用检查：
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 flutter analyze
 ```
 
@@ -173,8 +173,8 @@ npm run build
 静态页可以直接用浏览器打开：
 
 ```text
-kiki_product_html/all/index.html
-kiki_product_html/hikiki/index.html
+kiki_product_site/all/index.html
+kiki_product_site/hikiki/index.html
 ```
 
 ---
@@ -218,7 +218,7 @@ kiki_product_html/hikiki/index.html
 - [数据库文档](docs/database/README.md)
 - [部署文档](docs/deployment/README.md)
 - [TTS 文档](docs/tts/README.md)
-- [App 文档](kiki_web/docs/README.md)
+- [App 文档](kiki_flutter/docs/README.md)
 - [后端文档](kiki_server/docs/README.md)
 
 开发规范参考：
@@ -231,7 +231,7 @@ kiki_product_html/hikiki/index.html
 ## 开发约定
 
 - API 变更必须同步更新 `docs/api/`。
-- App 新功能遵循 `kiki_web` 项目自有的简化 DDD 分层。
+- App 新功能遵循 `kiki_flutter` 项目自有的简化 DDD 分层。
 - 管理后台接口以共享 API 文档为前后端契约。
 - 静态产品页改动后，需要确认 `product-static-sites-release.yml` 的校验条件仍然满足。
 - 提交前至少运行与改动相关的最小校验，例如 `flutter analyze`、`cargo test`、`npm run build` 或静态页校验。

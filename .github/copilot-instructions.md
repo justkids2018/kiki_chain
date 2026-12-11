@@ -92,7 +92,7 @@ Fallback behavior:
 
 ## Kiki Web Architecture Baseline (Mandatory)
 
-For `kiki_web` feature design and code generation, always apply this project-owned baseline:
+For `kiki_flutter` feature design and code generation, always apply this project-owned baseline:
 
 1. `docs/architecture/kiki_web_flutter_simplified_ddd_architecture.md`
 2. `docs/architecture/kiki_web_flutter_simplified_ddd_implementation_guide.md`

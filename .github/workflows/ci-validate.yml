@@ -44,14 +44,14 @@ jobs:
           cache: true
 
       - name: Flutter pub get
-        working-directory: kiki_web
+        working-directory: kiki_flutter
         run: flutter pub get
 
       - name: Flutter analyze
-        working-directory: kiki_web
+        working-directory: kiki_flutter
         run: flutter analyze
 
       # 暂时跳过测试，只做代码分析
       # - name: Flutter test
-      #   working-directory: kiki_web
+      #   working-directory: kiki_flutter
       #   run: flutter test

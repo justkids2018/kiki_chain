@@ -50,11 +50,11 @@ kiki_chain/
 │   ├── engineering/
 │   ├── features/
 │   └── business/
-├── kiki_web/          # Flutter App
+├── kiki_flutter/          # Flutter App
 ├── kiki_ios/          # Swift 原生 iOS
 ├── kiki_server/       # Rust 后端
 ├── kiki_admin/        # Vue 管理后台
-├── kiki_product_html/ # 静态官网
+├── kiki_product_site/ # 静态官网
 ├── nginx/
 ├── scripts/
 └── workspace/         # 工作区（已忽略）
@@ -64,12 +64,12 @@ kiki_chain/
 
 ### 高优先级
 1. **iOS 双轨道命名冲突**
-   - `kiki_web/ios/` - Flutter 生成的 iOS
+   - `kiki_flutter/ios/` - Flutter 生成的 iOS
    - `kiki_ios/` - Swift 原生 iOS
    - 建议：明确是保留 Flutter iOS 还是原生 iOS，或两者收敛
 
 2. **子项目文档分散**
-   - `kiki_web/docs/` 与根 `docs/` 边界模糊
+   - `kiki_flutter/docs/` 与根 `docs/` 边界模糊
    - 建议：制定文档分层规则（API 契约 vs 实现细节）
 
 ### 中优先级
@@ -94,6 +94,6 @@ kiki_chain/
 6. 🔲 子项目文档边界明确化
 
 ## 参考文档
-- [架构设计](architecture/kiki_web_flutter_simplified_ddd_architecture.md)
+- [架构设计](architecture/kiki_flutter_flutter_simplified_ddd_architecture.md)
 - [工程体系](engineering/README.md)
 - [API 开发规范](../AGENTS.md)

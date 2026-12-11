@@ -20,7 +20,7 @@
 
 发布策略：
 
-1. 只发布 `kiki_product_html/all/` 静态文件。
+1. 只发布 `kiki_product_site/all/` 静态文件。
 2. workflow 会上传到服务器 `releases/<release_id>`，再原子切换 `current`。
 3. 首次接入域名时，优先手动运行 `Product Static Sites Release` 并勾选 `install_nginx`，一次生成 `all.keepthinking.me` 与 `down.kiki.keepthinking.me` 的 nginx 配置。
 4. 后续改页面并 push 到 `main`，推荐由 `Product Static Sites Release` 一起发布两个静态站。

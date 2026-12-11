@@ -10,7 +10,7 @@ Options:
   --ip <server_ip>              Deploy server IP (required)
   --user <ssh_user>             Deploy SSH user (required)
   --remote-dir <path>           Remote base directory (default: ~/product_site_static)
-  --source-dir <path>           Local source dir (default: kiki_product_html)
+  --source-dir <path>           Local source dir (default: kiki_product_site)
   --site-url <url>              Optional URL to verify, e.g. https://all.keepthinking.me/
   --hikiki-url <url>            Optional URL to verify, e.g. https://all.keepthinking.me/hikiki/
   --insecure-url-check          Use curl -k for URL verification
@@ -27,7 +27,7 @@ EOF
 SERVER_IP=""
 SSH_USER=""
 REMOTE_DIR="~/product_site_static"
-SOURCE_DIR="kiki_product_html"
+SOURCE_DIR="kiki_product_site"
 SITE_URL=""
 HIKIKI_URL=""
 INSECURE_URL_CHECK="false"

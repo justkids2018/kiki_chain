@@ -18,7 +18,7 @@ permissions:
   contents: read
 
 env:
-  PRODUCT_SOURCE_DIR: kiki_product_html
+  PRODUCT_SOURCE_DIR: kiki_product_site
   SITE_DOMAIN: all.keepthinking.me
   SITE_URL: https://all.keepthinking.me/
   HIKIKI_URL: https://all.keepthinking.me/hikiki/

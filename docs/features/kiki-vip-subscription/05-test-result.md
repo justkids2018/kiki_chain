@@ -12,8 +12,8 @@ PASS
 |---------|-------------------|--------|
 | `cargo check` | `kiki_server` | PASS |
 | `cargo test` | `kiki_server` | PASS |
-| `flutter analyze` | `kiki_web` | PASS |
-| `flutter test test/scene_paywall_test.dart` | `kiki_web` | PASS |
+| `flutter analyze` | `kiki_flutter` | PASS |
+| `flutter test test/scene_paywall_test.dart` | `kiki_flutter` | PASS |
 
 ## Notes
 

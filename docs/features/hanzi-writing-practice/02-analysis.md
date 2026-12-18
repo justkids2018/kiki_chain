@@ -2,7 +2,7 @@
 
 ## 入口
 
-当前学习卡片页面位于 `kiki_web/lib/presentation/pages/interactive_image/`。
+当前学习卡片页面位于 `kiki_flutter/lib/presentation/pages/interactive_image/`。
 
 可复用数据来自 `InteractiveImageController.vocabularyRegions`，每个 `InteractiveRegion` 已包含：
 
@@ -12,7 +12,7 @@
 
 ## 方案约束
 
-1. `kiki_web` 新页面需按 `presentation/features/<feature>/pages|widgets|controllers` 组织。
+1. `kiki_flutter` 新页面需按 `presentation/features/<feature>/pages|widgets|controllers` 组织。
 2. 本功能不需要新增 API 或数据库字段。
 3. 打印能力需适配移动端系统打印，不能依赖 Web 浏览器打印。
 

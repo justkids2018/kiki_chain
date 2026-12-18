@@ -4,7 +4,7 @@
 
 项目中存在多个文档目录的混乱情况：
 - 根目录：`doc/` 和 `docs/` 并存
-- kiki_web：有 `doc/` 目录
+- kiki_flutter：有 `doc/` 目录
 - kiki_server：有 `doc/` 目录
 
 ## 已完成
@@ -27,7 +27,7 @@ doc/
 └── api/             # API 文档（已迁移）
 ```
 
-### kiki_web/doc/ 下的文档
+### kiki_flutter/doc/ 下的文档
 
 包含架构分析、数据流分析、UI 重构报告等约 20 个文件
 
@@ -72,7 +72,7 @@ docs/
 ├── prompts/               # AI Prompt 文档
 └── features/              # 功能设计文档
 
-kiki_web/docs/            # 前端专属文档
+kiki_flutter/docs/            # 前端专属文档
 kiki_server/docs/         # 后端专属文档
 ```
 

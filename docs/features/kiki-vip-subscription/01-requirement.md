@@ -80,7 +80,7 @@ Kiki 二期 VIP 付费墙、订阅与渠道支付统一能力
 
 - 业务需求：`docs/business/二期商业化方案-VIP订阅与支付-20260621.md`
 - API 契约：计划新增 `docs/api/endpoints/subscriptions.md`，并按需更新 `docs/api/endpoints/scenes.md` 与 `docs/api/endpoints/auth.md`
-- 前端实现：`kiki_web`
+- 前端实现：`kiki_flutter`
 - 后端实现：`kiki_server`
 
 ## 对齐确认

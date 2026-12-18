@@ -42,7 +42,7 @@
 **改造前**：
 ```
 ❌ doc/                    # 单数形式，不规范
-❌ kiki_web/doc/           # 单数形式
+❌ kiki_flutter/doc/           # 单数形式
 ❌ kiki_server/doc/        # 单数形式
 ❌ doc/api/                # API 文档分散
 ```
@@ -57,7 +57,7 @@
    ├── framework/          # 框架文档
    └── prompts/            # Prompt 文档
 
-✅ kiki_web/docs/         # 前端专属文档
+✅ kiki_flutter/docs/         # 前端专属文档
 ✅ kiki_server/docs/      # 后端专属文档
 ```
 
@@ -68,7 +68,7 @@
 - doc/api/chat_history.md
 - doc/api/chat_huihua.md
 - kiki_server/doc/api/ 混杂
-- kiki_web/doc/api/ 混杂
+- kiki_flutter/doc/api/ 混杂
 
 **改造后**：
 - ✅ 统一迁移到 `docs/api/endpoints/`
@@ -94,7 +94,7 @@
 | **API 接口定义** | `docs/api/endpoints/` | ⭐ 前后端共享契约 |
 | 开发规范 | `.ai/dev-prompts/` | 规范文档 |
 | 后端实现细节 | `kiki_server/docs/` | 后端专属 |
-| 前端实现细节 | `kiki_web/docs/` | 前端专属 |
+| 前端实现细节 | `kiki_flutter/docs/` | 前端专属 |
 | 整体架构设计 | `docs/architecture/` | 系统级架构 |
 
 ---

@@ -31,7 +31,7 @@ kiki_server/docs/              # 后端专属文档
 ├── database/                  # 数据库设计（物理层）
 └── ...
 
-kiki_web/docs/                # 前端专属文档  
+kiki_flutter/docs/                # 前端专属文档
 ├── components/               # 组件文档
 ├── state-management/         # 状态管理
 └── architecture/             # 前端架构（如 DDD 实现）
@@ -45,7 +45,7 @@ kiki_admin/docs/              # 管理后台专属文档（如果有）
 
 1. **API 接口文档** → `docs/api/endpoints/{module}.md`
 2. **后端实现细节** → `kiki_server/docs/`
-3. **前端实现细节** → `kiki_web/docs/`
+3. **前端实现细节** → `kiki_flutter/docs/`
 4. **整体架构设计** → `docs/architecture/`
 5. **部署运维相关** → `docs/deployment/` 或 `docs/project-ops.md`
 
@@ -135,7 +135,7 @@ docs/api/endpoints/new-feature.md
 kiki_server/docs/implementation/new-feature.md
 
 # 3. 前端使用文档
-kiki_web/docs/new-feature.md
+kiki_flutter/docs/new-feature.md
 ```
 
 **场景 2：新增开发规范**

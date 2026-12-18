@@ -21,7 +21,7 @@
 ## 待在 Flutter 环境执行
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 flutter pub get
 flutter analyze
 flutter test

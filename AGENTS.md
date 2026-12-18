@@ -16,8 +16,8 @@ Project engineering system rules live under `docs/engineering/`.
 Read `docs/engineering/README.md` before changing project structure, database files,
 API contracts, deployment scripts, local development scripts, CI gates, or Agent rules.
 
-For `kiki_web` architecture generation, use project-owned docs in `docs/architecture/` as the baseline.
-For `kiki_web` implementation rules, follow `docs/architecture/kiki_web_flutter_simplified_ddd_architecture.md` and `docs/architecture/kiki_web_flutter_simplified_ddd_implementation_guide.md`.
+For `kiki_flutter` architecture generation, use project-owned docs in `docs/architecture/` as the baseline.
+For `kiki_flutter` implementation rules, follow `docs/architecture/kiki_flutter_flutter_simplified_ddd_architecture.md` and `docs/architecture/kiki_flutter_flutter_simplified_ddd_implementation_guide.md`.
 
 ## Development Standards
 

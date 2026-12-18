@@ -103,7 +103,7 @@ rsync -avz \
   --exclude 'target/' \
   --exclude 'node_modules/' \
   --exclude '.git/' \
-  --exclude 'kiki_web/' \
+  --exclude 'kiki_flutter/' \
   --exclude '.DS_Store' \
   --exclude '*.swp' \
   --exclude 'kiki_server/target/' \

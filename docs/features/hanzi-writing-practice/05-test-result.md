@@ -33,7 +33,7 @@ flutter test
 在可用 Flutter 环境中执行：
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 flutter pub get
 flutter analyze
 flutter test

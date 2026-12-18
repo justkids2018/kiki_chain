@@ -30,7 +30,7 @@
   - `UserRepository` 没有更新 VIP 到期的独立方法，只能 `save(user)`。
   - 场景 DTO 没有 `is_free` / `requires_vip` / `is_locked` 字段。
 
-### 前端 `kiki_web`
+### 前端 `kiki_flutter`
 
 - 技术栈：Flutter + GetX + Dio。
 - 架构基线：`UI -> Controller -> Domain -> Repository -> DataSource/ApiService -> Network`。

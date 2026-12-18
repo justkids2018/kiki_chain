@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
-# 从 kiki_web/android/key.properties 读取签名信息并写入 GitHub Actions Secrets
+# 从 kiki_flutter/android/key.properties 读取签名信息并写入 GitHub Actions Secrets
 # 用法: gh auth login && bash scripts/setup_android_secrets.sh
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-KEY_PROPS="${SCRIPT_DIR}/../kiki_web/android/key.properties"
+KEY_PROPS="${SCRIPT_DIR}/../kiki_flutter/android/key.properties"
 
 if [[ ! -f "${KEY_PROPS}" ]]; then
   echo "❌ key.properties not found: ${KEY_PROPS}"

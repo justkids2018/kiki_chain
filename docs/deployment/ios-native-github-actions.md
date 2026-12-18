@@ -2,7 +2,7 @@
 
 ## 唯一 iOS 打包入口
 
-`.github/workflows/ios-native-release.yml` 从 `kiki_ios/KikiNative.xcodeproj` 构建原生 SwiftUI App。`main` 分支的 `kiki_ios/**` 或该 workflow 变更会自动触发，也可从 Actions 手动运行。成功后上传签名 IPA、Xcode archive，并将 App Store Connect 导出的 IPA 上传到 TestFlight。原 Flutter iOS 自动打包工作流已移除；`kiki_web` 的 Flutter 源码保留。
+`.github/workflows/ios-native-release.yml` 从 `kiki_ios/KikiNative.xcodeproj` 构建原生 SwiftUI App。`main` 分支的 `kiki_ios/**` 或该 workflow 变更会自动触发，也可从 Actions 手动运行。成功后上传签名 IPA、Xcode archive，并将 App Store Connect 导出的 IPA 上传到 TestFlight。原 Flutter iOS 自动打包工作流已移除；`kiki_flutter` 的 Flutter 源码保留。
 
 原生 App 沿用 Flutter iOS 的 Bundle ID `com.just.kiki`、团队 `32YC6822Q7`、Apple Distribution 证书和 App Store Provisioning Profile。相同 Bundle ID 的新安装包会被系统视作同一个 App；提交 App Store Connect 时仍须满足版本号、能力配置和审核要求。
 

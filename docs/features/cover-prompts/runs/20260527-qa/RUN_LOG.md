@@ -2,7 +2,7 @@
 PASS
 
 ## Scope
-- Regenerated and QA-validated 6 cover prompt files under `kiki_web/doc/image/prompts/`:
+- Regenerated and QA-validated 6 cover prompt files under `kiki_flutter/doc/image/prompts/`:
   - `01_daily_life_cover.md`
   - `02_playground_cover.md`
   - `03_number_recognition_cover.md`
@@ -13,7 +13,7 @@ PASS
 ## Command
 ```bash
 cd /Users/qisd/Documents/development/my_project/kiki_chain && fail=0
-for f in kiki_web/doc/image/prompts/*_cover.md; do
+for f in kiki_flutter/doc/image/prompts/*_cover.md; do
   echo "[CHECK] $f"
   rg -n "必须具备前景 / 中景 / 后景分层" "$f" >/dev/null || { echo "  - missing depth layering rule"; fail=1; }
   rg -n "10 岁姐姐 \+ 4 岁双马尾妹妹" "$f" >/dev/null || { echo "  - missing sisters baseline"; fail=1; }
@@ -39,17 +39,17 @@ fi
 
 ## Stdout
 ```text
-[CHECK] kiki_web/doc/image/prompts/01_daily_life_cover.md
+[CHECK] kiki_flutter/doc/image/prompts/01_daily_life_cover.md
   - OK
-[CHECK] kiki_web/doc/image/prompts/02_playground_cover.md
+[CHECK] kiki_flutter/doc/image/prompts/02_playground_cover.md
   - OK
-[CHECK] kiki_web/doc/image/prompts/03_number_recognition_cover.md
+[CHECK] kiki_flutter/doc/image/prompts/03_number_recognition_cover.md
   - OK
-[CHECK] kiki_web/doc/image/prompts/04_letter_recognition_cover.md
+[CHECK] kiki_flutter/doc/image/prompts/04_letter_recognition_cover.md
   - OK
-[CHECK] kiki_web/doc/image/prompts/05_traditional_festivals_cover.md
+[CHECK] kiki_flutter/doc/image/prompts/05_traditional_festivals_cover.md
   - OK
-[CHECK] kiki_web/doc/image/prompts/06_school_commute_cover.md
+[CHECK] kiki_flutter/doc/image/prompts/06_school_commute_cover.md
   - OK
 QA_RULE_CHECK: PASS
 ```

@@ -7,9 +7,9 @@ PASS for static configuration validation. GitHub-hosted Android packaging and Te
 ## Commands
 
 ```text
-plutil -lint kiki_web/ios/Runner/Info.plist
-/usr/libexec/PlistBuddy -c 'Print :UIRequiresFullScreen' kiki_web/ios/Runner/Info.plist
-/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad' kiki_web/ios/Runner/Info.plist
+plutil -lint kiki_flutter/ios/Runner/Info.plist
+/usr/libexec/PlistBuddy -c 'Print :UIRequiresFullScreen' kiki_flutter/ios/Runner/Info.plist
+/usr/libexec/PlistBuddy -c 'Print :UISupportedInterfaceOrientations~ipad' kiki_flutter/ios/Runner/Info.plist
 ruby -e 'require "yaml"; ARGV.each { |f| YAML.parse_file(f) }' .github/workflows/android-release.yml .github/workflows/ios-release.yml .github/workflows/ci-validate.yml
 curl -fsSI https://services.gradle.org/distributions/gradle-8.14.3-all.zip
 curl -fsSI https://dl.google.com/dl/android/maven2/com/android/tools/build/gradle/8.11.1/gradle-8.11.1.pom

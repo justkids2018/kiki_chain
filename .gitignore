@@ -1,8 +1,12 @@
 # Build artifacts
 kiki_server/target/
-kiki_web/.dart_tool/
-kiki_web/build/
-kiki_web/android/build/
+kiki_flutter/.dart_tool/
+kiki_flutter/build/
+kiki_flutter/android/build/
+kiki_flutter/android/app/.cxx/
+kiki_flutter/tools/image_region_generator/.venv/
+kiki_flutter/app/ios/Flutter/Generated.xcconfig
+kiki_flutter/app/ios/Flutter/flutter_export_environment.sh
 kiki_admin/node_modules/
 kiki_admin/dist/
 kiki_admin/.vite/

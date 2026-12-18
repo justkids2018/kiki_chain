@@ -7,7 +7,7 @@
 - ✅ 扫描 3 个场景 JSON 文件
 - ✅ 提取 64 个唯一汉字
 - ✅ 下载 64 个笔顺 JSON 文件（272KB）
-- ✅ 保存到 `kiki_web/assets/data/stroke_order/`
+- ✅ 保存到 `kiki_flutter/assets/data/stroke_order/`
 
 ### 2. 代码修改
 - ✅ 修改 `StrokeOrderService` 添加 Assets 读取层
@@ -153,7 +153,7 @@ void _preloadStrokeData() {
 
 ```bash
 # 删除旧数据
-rm -rf kiki_web/assets/data/stroke_order/*.json
+rm -rf kiki_flutter/assets/data/stroke_order/*.json
 
 # 重新下载
 python3 scripts/download_stroke_data.py

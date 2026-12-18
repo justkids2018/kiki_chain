@@ -322,7 +322,7 @@ pubspec 中对 tts_models 声明较宽，包含大量目录级资源，导致会
 
 改动清单：
 
-1. 收紧 kiki_web/pubspec.yaml 的 assets 声明
+1. 收紧 kiki_flutter/pubspec.yaml 的 assets 声明
    - 删除目录级全量声明，改为精确文件白名单。
    - 尤其删除 espeak-ng-data/lang 下大量未用语言族目录声明。
 
@@ -356,10 +356,10 @@ pubspec 中对 tts_models 声明较宽，包含大量目录级资源，导致会
    - 下载失败时给用户提示，并允许重试。
 
 3. 代码改造点
-   - kiki_web/lib/core/speech/model_download_manager.dart
+   - kiki_flutter/lib/core/speech/model_download_manager.dart
      - 把 download 从禁用改为可用（仅英文启用）。
      - 增加文件校验和、版本号校验。
-   - kiki_web/lib/core/speech/local_speech_service.dart
+   - kiki_flutter/lib/core/speech/local_speech_service.dart
      - 英文引擎初始化时，先检查本地，再触发下载。
      - 下载中返回可感知状态（用于 UI 提示）。
 

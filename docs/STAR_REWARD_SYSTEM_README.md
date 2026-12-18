@@ -72,7 +72,7 @@ cargo run --release
 ### 3. 前端启动
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 
 # 安装依赖（首次）
 flutter pub get
@@ -170,7 +170,7 @@ kiki_chain/
 │       ├── deploy_learning_system.sh  # 部署脚本
 │       └── test_learning_api.sh       # API测试脚本
 │
-├── kiki_web/                       # 前端应用
+├── kiki_flutter/                       # 前端应用
 │   ├── lib/
 │   │   ├── data/
 │   │   │   ├── models/learning/    # 数据模型

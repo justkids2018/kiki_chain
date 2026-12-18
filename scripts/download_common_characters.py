@@ -88,7 +88,7 @@ def main():
 
     # 项目根目录
     project_root = Path(__file__).parent.parent
-    output_dir = project_root / 'kiki_web' / 'assets' / 'data' / 'stroke_order'
+    output_dir = project_root / 'kiki_flutter' / 'assets' / 'data' / 'stroke_order'
     output_dir.mkdir(parents=True, exist_ok=True)
 
     print("=" * 70)

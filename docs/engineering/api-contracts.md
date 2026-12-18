@@ -24,7 +24,7 @@ docs/api/
 | 项目 | 职责 |
 |---|---|
 | `kiki_server/` | 按 `docs/api/` 实现接口 |
-| `kiki_web/` | 按 `docs/api/` 调用用户端接口 |
+| `kiki_flutter/` | 按 `docs/api/` 调用用户端接口 |
 | `kiki_admin/` | 按 `docs/api/` 调用管理端接口 |
 
 后端可以在 `kiki_server/docs/` 写实现说明，但不能把它当跨端 API 契约。

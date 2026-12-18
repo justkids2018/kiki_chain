@@ -1,0 +1,515 @@
+[
+  {
+    "scene_slug": "demo_animals",
+    "card_slug": "kiki_dongwuyuan",
+    "image": "kiki_flutter/doc/card-generation/scene-info/demo_animals/kiki_dongwuyuan/kiki_dongwuyuan.jpg",
+    "json": "kiki_flutter/doc/card-generation/scene-info/demo_animals/kiki_dongwuyuan/kiki_dongwuyuan.json",
+    "prompt": "kiki_flutter/doc/card-generation/scene-info/demo_animals/kiki_dongwuyuan/prompt.md"
+  },
+  {
+    "scene_slug": "demo_plants",
+    "card_slug": "kiki_zhiwuyuan",
+    "image": "kiki_flutter/doc/card-generation/scene-info/demo_plants/kiki_zhiwuyuan/kiki_zhiwuyuan.jpg",
+    "json": "kiki_flutter/doc/card-generation/scene-info/demo_plants/kiki_zhiwuyuan/kiki_zhiwuyuan.json",
+    "prompt": "kiki_flutter/doc/card-generation/scene-info/demo_plants/kiki_zhiwuyuan/prompt.md"
+  },
+  {
+    "scene_slug": "demo_classroom",
+    "card_slug": "kiki_jiaoshi",
+    "image": "",
+    "json": "kiki_flutter/doc/card-generation/scene-info/demo_classroom/kiki_jiaoshi/kiki_jiaoshi.json",
+    "prompt": "kiki_flutter/doc/card-generation/scene-info/demo_classroom/kiki_jiaoshi/prompt.md",
+    "note": "待补充 kiki_jiaoshi 场景图"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_01_操场晨练",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_01_操场晨练/kik_晨光乐趣_01_操场晨练.md",
+    "prompt": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_01_操场晨练/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_01_操场晨练/kik_晨光乐趣_01_操场晨练.jpg",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_01_操场晨练/kik_晨光乐趣_01_操场晨练.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_02_升旗仪式",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_02_升旗仪式/kik_晨光乐趣_02_升旗仪式.md",
+    "prompt": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_02_升旗仪式/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_02_升旗仪式/kik_晨光乐趣_02_升旗仪式.jpg",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_02_升旗仪式/kik_晨光乐趣_02_升旗仪式.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_03_晨读时光",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_03_晨读时光/kik_晨光乐趣_03_晨读时光.md",
+    "prompt": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_03_晨读时光/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_03_晨读时光/kik_晨光乐趣_03_晨读时光.jpg",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_03_晨读时光/kik_晨光乐趣_03_晨读时光.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_04_课间游戏",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_04_课间游戏/kik_晨光乐趣_04_课间游戏.md",
+    "prompt": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_04_课间游戏/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_04_课间游戏/kik_晨光乐趣_04_课间游戏.jpg",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_04_课间游戏/kik_晨光乐趣_04_课间游戏.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_05_手工课",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_05_手工课/kik_晨光乐趣_05_手工课.md",
+    "prompt": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_05_手工课/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_05_手工课/kik_晨光乐趣_05_手工课.jpg",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_05_手工课/kik_晨光乐趣_05_手工课.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_06_校园花园",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_06_校园花园/kik_晨光乐趣_06_校园花园.md",
+    "prompt": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_06_校园花园/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_06_校园花园/kik_晨光乐趣_06_校园花园.jpg",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_06_校园花园/kik_晨光乐趣_06_校园花园.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_02_数学思维",
+    "card_slug": "kik_数学思维_01_数字乐园",
+    "prompt_md": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_01_数字乐园/kik_数学思维_01_数字乐园.md",
+    "prompt": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_01_数字乐园/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_01_数字乐园/kik_数学思维_01_数字乐园.png",
+    "json": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_01_数字乐园/kik_数学思维_01_数字乐园.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_02_数学思维",
+    "card_slug": "kik_数学思维_02_形状世界",
+    "prompt_md": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_02_形状世界/kik_数学思维_02_形状世界.md",
+    "prompt": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_02_形状世界/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_02_形状世界/kik_数学思维_02_形状世界.png",
+    "json": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_02_形状世界/kik_数学思维_02_形状世界.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_02_数学思维",
+    "card_slug": "kik_数学思维_03_水果计数",
+    "prompt_md": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_03_水果计数/kik_数学思维_03_水果计数.md",
+    "prompt": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_03_水果计数/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_03_水果计数/kik_数学思维_03_水果计数.png",
+    "json": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_03_水果计数/kik_数学思维_03_水果计数.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_02_数学思维",
+    "card_slug": "kik_数学思维_04_量一量",
+    "prompt_md": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_04_量一量/kik_数学思维_04_量一量.md",
+    "prompt": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_04_量一量/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_04_量一量/kik_数学思维_04_量一量.png",
+    "json": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_04_量一量/kik_数学思维_04_量一量.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_02_数学思维",
+    "card_slug": "kik_数学思维_05_配对游戏",
+    "prompt_md": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_05_配对游戏/kik_数学思维_05_配对游戏.md",
+    "prompt": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_05_配对游戏/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_05_配对游戏/kik_数学思维_05_配对游戏.png",
+    "json": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_05_配对游戏/kik_数学思维_05_配对游戏.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_02_数学思维",
+    "card_slug": "kik_数学思维_06_比大小",
+    "prompt_md": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_06_比大小/kik_数学思维_06_比大小.md",
+    "prompt": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_06_比大小/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_06_比大小/kik_数学思维_06_比大小.png",
+    "json": "doc/card-generation/scene-info/scene_02_数学思维/kik_数学思维_06_比大小/kik_数学思维_06_比大小.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_03_日常生活",
+    "card_slug": "kik_日常生活_01_超市购物",
+    "prompt_md": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_01_超市购物/kik_日常生活_01_超市购物.md",
+    "prompt": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_01_超市购物/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_01_超市购物/kik_日常生活_01_超市购物.png",
+    "json": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_01_超市购物/kik_日常生活_01_超市购物.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_03_日常生活",
+    "card_slug": "kik_日常生活_02_公园散步",
+    "prompt_md": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_02_公园散步/kik_日常生活_02_公园散步.md",
+    "prompt": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_02_公园散步/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_02_公园散步/kik_日常生活_02_公园散步.png",
+    "json": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_02_公园散步/kik_日常生活_02_公园散步.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_03_日常生活",
+    "card_slug": "kik_日常生活_03_生日派对",
+    "prompt_md": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_03_生日派对/kik_日常生活_03_生日派对.md",
+    "prompt": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_03_生日派对/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_03_生日派对/kik_日常生活_03_生日派对.png",
+    "json": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_03_生日派对/kik_日常生活_03_生日派对.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_03_日常生活",
+    "card_slug": "kik_日常生活_04_洗澡时间",
+    "prompt_md": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_04_洗澡时间/kik_日常生活_04_洗澡时间.md",
+    "prompt": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_04_洗澡时间/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_04_洗澡时间/kik_日常生活_04_洗澡时间.png",
+    "json": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_04_洗澡时间/kik_日常生活_04_洗澡时间.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_03_日常生活",
+    "card_slug": "kik_日常生活_05_穿衣搭配",
+    "prompt_md": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_05_穿衣搭配/kik_日常生活_05_穿衣搭配.md",
+    "prompt": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_05_穿衣搭配/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_05_穿衣搭配/kik_日常生活_05_穿衣搭配.png",
+    "json": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_05_穿衣搭配/kik_日常生活_05_穿衣搭配.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_03_日常生活",
+    "card_slug": "kik_日常生活_06_看医生",
+    "prompt_md": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_06_看医生/kik_日常生活_06_看医生.md",
+    "prompt": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_06_看医生/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_06_看医生/kik_日常生活_06_看医生.png",
+    "json": "doc/card-generation/scene-info/scene_03_日常生活/kik_日常生活_06_看医生/kik_日常生活_06_看医生.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_04_游乐场景",
+    "card_slug": "kik_游乐场景_01_恐龙世界",
+    "prompt_md": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_01_恐龙世界/kik_游乐场景_01_恐龙世界.md",
+    "prompt": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_01_恐龙世界/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_01_恐龙世界/kik_游乐场景_01_恐龙世界.png",
+    "json": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_01_恐龙世界/kik_游乐场景_01_恐龙世界.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_04_游乐场景",
+    "card_slug": "kik_游乐场景_02_太空探险",
+    "prompt_md": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_02_太空探险/kik_游乐场景_02_太空探险.md",
+    "prompt": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_02_太空探险/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_02_太空探险/kik_游乐场景_02_太空探险.png",
+    "json": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_02_太空探险/kik_游乐场景_02_太空探险.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_04_游乐场景",
+    "card_slug": "kik_游乐场景_03_海盗船",
+    "prompt_md": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_03_海盗船/kik_游乐场景_03_海盗船.md",
+    "prompt": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_03_海盗船/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_03_海盗船/kik_游乐场景_03_海盗船.png",
+    "json": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_03_海盗船/kik_游乐场景_03_海盗船.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_04_游乐场景",
+    "card_slug": "kik_游乐场景_04_童话城堡",
+    "prompt_md": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_04_童话城堡/kik_游乐场景_04_童话城堡.md",
+    "prompt": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_04_童话城堡/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_04_童话城堡/kik_游乐场景_04_童话城堡.png",
+    "json": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_04_童话城堡/kik_游乐场景_04_童话城堡.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_04_游乐场景",
+    "card_slug": "kik_游乐场景_05_马戏团",
+    "prompt_md": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_05_马戏团/kik_游乐场景_05_马戏团.md",
+    "prompt": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_05_马戏团/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_05_马戏团/kik_游乐场景_05_马戏团.png",
+    "json": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_05_马戏团/kik_游乐场景_05_马戏团.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_04_游乐场景",
+    "card_slug": "kik_游乐场景_06_沙滩乐园",
+    "prompt_md": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_06_沙滩乐园/kik_游乐场景_06_沙滩乐园.md",
+    "prompt": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_06_沙滩乐园/prompt.md",
+    "image": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_06_沙滩乐园/kik_游乐场景_06_沙滩乐园.png",
+    "json": "doc/card-generation/scene-info/scene_04_游乐场景/kik_游乐场景_06_沙滩乐园/kik_游乐场景_06_沙滩乐园.json",
+    "source": "SCENES.md"
+  },
+  {
+    "scene_slug": "scene_05_入学准备",
+    "card_slug": "kik_入学准备_01_家庭成员",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_入学准备/kik_入学准备_01_家庭成员/kik_入学准备_01_家庭成员.md",
+    "prompt": "",
+    "image": "",
+    "json": "",
+    "source": "3-6_school_readiness",
+    "status": "deprecated",
+    "note": "已被 scene_05_中国节日 替换；保留作历史参考"
+  },
+  {
+    "scene_slug": "scene_05_入学准备",
+    "card_slug": "kik_入学准备_02_身体动作",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_入学准备/kik_入学准备_02_身体动作/kik_入学准备_02_身体动作.md",
+    "prompt": "",
+    "image": "",
+    "json": "",
+    "source": "3-6_school_readiness",
+    "status": "deprecated",
+    "note": "已被 scene_05_中国节日 替换；保留作历史参考"
+  },
+  {
+    "scene_slug": "scene_05_入学准备",
+    "card_slug": "kik_入学准备_03_情绪礼貌",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_入学准备/kik_入学准备_03_情绪礼貌/kik_入学准备_03_情绪礼貌.md",
+    "prompt": "",
+    "image": "",
+    "json": "",
+    "source": "3-6_school_readiness",
+    "status": "deprecated",
+    "note": "已被 scene_05_中国节日 替换；保留作历史参考"
+  },
+  {
+    "scene_slug": "scene_05_入学准备",
+    "card_slug": "kik_入学准备_04_天气四季",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_入学准备/kik_入学准备_04_天气四季/kik_入学准备_04_天气四季.md",
+    "prompt": "",
+    "image": "",
+    "json": "",
+    "source": "3-6_school_readiness",
+    "status": "deprecated",
+    "note": "已被 scene_05_中国节日 替换；保留作历史参考"
+  },
+  {
+    "scene_slug": "scene_05_入学准备",
+    "card_slug": "kik_入学准备_05_空间方位",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_入学准备/kik_入学准备_05_空间方位/kik_入学准备_05_空间方位.md",
+    "prompt": "",
+    "image": "",
+    "json": "",
+    "source": "3-6_school_readiness",
+    "status": "deprecated",
+    "note": "已被 scene_05_中国节日 替换；保留作历史参考"
+  },
+  {
+    "scene_slug": "scene_05_入学准备",
+    "card_slug": "kik_入学准备_06_生活自理",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_入学准备/kik_入学准备_06_生活自理/kik_入学准备_06_生活自理.md",
+    "prompt": "",
+    "image": "",
+    "json": "",
+    "source": "3-6_school_readiness",
+    "status": "deprecated",
+    "note": "已被 scene_05_中国节日 替换；保留作历史参考"
+  },
+  {
+    "scene_slug": "scene_05_中国节日",
+    "card_slug": "kik_中国节日_01_端午节",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_01_端午节/kik_中国节日_01_端午节.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_01_端午节/kik_中国节日_01_端午节.png",
+    "json": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_01_端午节/kik_中国节日_01_端午节.json",
+    "source": "3-6_chinese_festivals",
+    "status": "planned_md_only",
+    "note_en": "Dragon Boat Festival"
+  },
+  {
+    "scene_slug": "scene_05_中国节日",
+    "card_slug": "kik_中国节日_02_中秋节",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_02_中秋节/kik_中国节日_02_中秋节.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_02_中秋节/kik_中国节日_02_中秋节.png",
+    "json": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_02_中秋节/kik_中国节日_02_中秋节.json",
+    "source": "3-6_chinese_festivals",
+    "status": "planned_md_only",
+    "note_en": "Mid-Autumn Festival"
+  },
+  {
+    "scene_slug": "scene_05_中国节日",
+    "card_slug": "kik_中国节日_03_重阳节",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_03_重阳节/kik_中国节日_03_重阳节.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_03_重阳节/kik_中国节日_03_重阳节.png",
+    "json": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_03_重阳节/kik_中国节日_03_重阳节.json",
+    "source": "3-6_chinese_festivals",
+    "status": "planned_md_only",
+    "note_en": "Double Ninth Festival"
+  },
+  {
+    "scene_slug": "scene_05_中国节日",
+    "card_slug": "kik_中国节日_04_冬至",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_04_冬至/kik_中国节日_04_冬至.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_04_冬至/kik_中国节日_04_冬至.png",
+    "json": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_04_冬至/kik_中国节日_04_冬至.json",
+    "source": "3-6_chinese_festivals",
+    "status": "planned_md_only",
+    "note_en": "Winter Solstice"
+  },
+  {
+    "scene_slug": "scene_05_中国节日",
+    "card_slug": "kik_中国节日_05_春节",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_05_春节/kik_中国节日_05_春节.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_05_春节/kik_中国节日_05_春节.png",
+    "json": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_05_春节/kik_中国节日_05_春节.json",
+    "source": "3-6_chinese_festivals",
+    "status": "planned_md_only",
+    "note_en": "Spring Festival"
+  },
+  {
+    "scene_slug": "scene_05_中国节日",
+    "card_slug": "kik_中国节日_06_元宵节",
+    "prompt_md": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_06_元宵节/kik_中国节日_06_元宵节.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_06_元宵节/kik_中国节日_06_元宵节.png",
+    "json": "doc/card-generation/scene-info/scene_05_中国节日/kik_中国节日_06_元宵节/kik_中国节日_06_元宵节.json",
+    "source": "3-6_chinese_festivals",
+    "status": "planned_md_only",
+    "note_en": "Lantern Festival"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_07_教室角落",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_07_教室角落/kik_晨光乐趣_07_教室角落.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_07_教室角落/kik_晨光乐趣_07_教室角落.png",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_07_教室角落/kik_晨光乐趣_07_教室角落.json",
+    "source": "3-6_morning_joy_extension",
+    "status": "planned_md_only",
+    "note_en": "Classroom Corner"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_08_图书角",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_08_图书角/kik_晨光乐趣_08_图书角.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_08_图书角/kik_晨光乐趣_08_图书角.png",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_08_图书角/kik_晨光乐趣_08_图书角.json",
+    "source": "3-6_morning_joy_extension",
+    "status": "planned_md_only",
+    "note_en": "Reading Corner"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_09_午餐时间",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_09_午餐时间/kik_晨光乐趣_09_午餐时间.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_09_午餐时间/kik_晨光乐趣_09_午餐时间.png",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_09_午餐时间/kik_晨光乐趣_09_午餐时间.json",
+    "source": "3-6_morning_joy_extension",
+    "status": "planned_md_only",
+    "note_en": "Lunch Time"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_10_午睡时光",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_10_午睡时光/kik_晨光乐趣_10_午睡时光.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_10_午睡时光/kik_晨光乐趣_10_午睡时光.png",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_10_午睡时光/kik_晨光乐趣_10_午睡时光.json",
+    "source": "3-6_morning_joy_extension",
+    "status": "planned_md_only",
+    "note_en": "Nap Time"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_11_音乐律动",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_11_音乐律动/kik_晨光乐趣_11_音乐律动.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_11_音乐律动/kik_晨光乐趣_11_音乐律动.png",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_11_音乐律动/kik_晨光乐趣_11_音乐律动.json",
+    "source": "3-6_morning_joy_extension",
+    "status": "planned_md_only",
+    "note_en": "Music & Movement"
+  },
+  {
+    "scene_slug": "scene_01_晨光乐趣",
+    "card_slug": "kik_晨光乐趣_12_放学回家",
+    "prompt_md": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_12_放学回家/kik_晨光乐趣_12_放学回家.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_12_放学回家/kik_晨光乐趣_12_放学回家.png",
+    "json": "doc/card-generation/scene-info/scene_01_晨光乐趣/kik_晨光乐趣_12_放学回家/kik_晨光乐趣_12_放学回家.json",
+    "source": "3-6_morning_joy_extension",
+    "status": "planned_md_only",
+    "note_en": "Going Home"
+  },
+  {
+    "scene_slug": "scene_06_世界足球节",
+    "card_slug": "kik_世界足球节_01_球场开赛",
+    "prompt_md": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_01_球场开赛/kik_世界足球节_01_球场开赛.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_01_球场开赛/kik_世界足球节_01_球场开赛.png",
+    "json": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_01_球场开赛/kik_世界足球节_01_球场开赛.json",
+    "source": "3-6_world_soccer_festival",
+    "status": "planned_md_only",
+    "note_en": "Kickoff"
+  },
+  {
+    "scene_slug": "scene_06_世界足球节",
+    "card_slug": "kik_世界足球节_02_训练时间",
+    "prompt_md": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_02_训练时间/kik_世界足球节_02_训练时间.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_02_训练时间/kik_世界足球节_02_训练时间.png",
+    "json": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_02_训练时间/kik_世界足球节_02_训练时间.json",
+    "source": "3-6_world_soccer_festival",
+    "status": "planned_md_only",
+    "note_en": "Training Time"
+  },
+  {
+    "scene_slug": "scene_06_世界足球节",
+    "card_slug": "kik_世界足球节_03_观赛派对",
+    "prompt_md": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_03_观赛派对/kik_世界足球节_03_观赛派对.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_03_观赛派对/kik_世界足球节_03_观赛派对.png",
+    "json": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_03_观赛派对/kik_世界足球节_03_观赛派对.json",
+    "source": "3-6_world_soccer_festival",
+    "status": "planned_md_only",
+    "note_en": "Watching Party"
+  },
+  {
+    "scene_slug": "scene_06_世界足球节",
+    "card_slug": "kik_世界足球节_04_颁奖时刻",
+    "prompt_md": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_04_颁奖时刻/kik_世界足球节_04_颁奖时刻.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_04_颁奖时刻/kik_世界足球节_04_颁奖时刻.png",
+    "json": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_04_颁奖时刻/kik_世界足球节_04_颁奖时刻.json",
+    "source": "3-6_world_soccer_festival",
+    "status": "planned_md_only",
+    "note_en": "Award Moment"
+  },
+  {
+    "scene_slug": "scene_06_世界足球节",
+    "card_slug": "kik_世界足球节_05_球迷广场",
+    "prompt_md": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_05_球迷广场/kik_世界足球节_05_球迷广场.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_05_球迷广场/kik_世界足球节_05_球迷广场.png",
+    "json": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_05_球迷广场/kik_世界足球节_05_球迷广场.json",
+    "source": "3-6_world_soccer_festival",
+    "status": "planned_md_only",
+    "note_en": "Fan Square"
+  },
+  {
+    "scene_slug": "scene_06_世界足球节",
+    "card_slug": "kik_世界足球节_06_守门练习",
+    "prompt_md": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_06_守门练习/kik_世界足球节_06_守门练习.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_06_守门练习/kik_世界足球节_06_守门练习.png",
+    "json": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_06_守门练习/kik_世界足球节_06_守门练习.json",
+    "source": "3-6_world_soccer_festival",
+    "status": "planned_md_only",
+    "note_en": "Goalkeeper Practice"
+  },
+  {
+    "scene_slug": "scene_06_世界足球节",
+    "card_slug": "kik_世界足球节_07_足球现场",
+    "prompt_md": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_07_足球现场/kik_世界足球节_07_足球现场.md",
+    "prompt": "",
+    "image": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_07_足球现场/kik_世界足球节_07_足球现场.png",
+    "json": "doc/card-generation/scene-info/scene_06_世界足球节/kik_世界足球节_07_足球现场/kik_世界足球节_07_足球现场.json",
+    "source": "3-6_world_soccer_festival",
+    "status": "planned_md_only",
+    "note_en": "Live Soccer Scene"
+  }
+]

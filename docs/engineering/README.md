@@ -40,7 +40,8 @@ kiki_chain/
 │   ├── database/                     # 数据库事实源
 │   ├── docs/                         # 后端实现文档
 │   └── src/                          # 后端实现
-├── kiki_web/                         # Flutter 用户端
+├── kiki_flutter/                         # Flutter 用户端
+├── kiki_ios/                         # 原生 iOS 客户端
 ├── kiki_admin/                       # 管理后台
 ├── scripts/
 │   ├── deploy-release/               # 发布部署编排

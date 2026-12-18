@@ -8,7 +8,7 @@
 |------|------|------|
 | **API 接口定义** | `docs/api/endpoints/` | ⭐ 前后端共享契约 |
 | 后端实现细节 | `kiki_server/docs/` | 后端代码实现说明 |
-| 前端实现细节 | `kiki_web/docs/` | 前端代码实现说明 |
+| 前端实现细节 | `kiki_flutter/docs/` | 前端代码实现说明 |
 | 整体架构设计 | `docs/architecture/` | 系统级架构文档 |
 | 工程体系规则 | `docs/engineering/` | 目录归属、数据库、部署、CI、Agent 协作 |
 | 数据库事实源 | `kiki_server/database/` | 数据库初始化、迁移、schema 快照 |
@@ -60,7 +60,7 @@ kiki_chain/                         # 项目根目录
 │   │   └── api/                 # 后端 API 实现说明（非契约）
 │   └── ...
 │
-├── kiki_web/                     # 前端项目
+├── kiki_flutter/                     # 前端项目
 │   ├── docs/                     # 前端专属文档
 │   │   ├── components/          # 组件文档
 │   │   ├── state-management/    # 状态管理
@@ -80,18 +80,18 @@ kiki_chain/                         # 项目根目录
 
 - ✅ 正确：`docs/api/endpoints/scenes.md`
 - ❌ 错误：`kiki_server/docs/api/`（这里只能放实现说明）
-- ❌ 错误：`kiki_web/docs/api/`（前端不应该定义接口）
+- ❌ 错误：`kiki_flutter/docs/api/`（前端不应该定义接口）
 
 ### 规则 2：实现细节 → 对应子项目的 docs/
 
 - 后端如何实现某个接口 → `kiki_server/docs/implementation/`
-- 前端如何调用接口 → `kiki_web/docs/`
+- 前端如何调用接口 → `kiki_flutter/docs/`
 - 数据库初始化、迁移、schema 快照 → 目标事实源 `kiki_server/database/`
 
 ### 规则 3：架构设计 → 看范围
 
 - **系统级架构**（前后端如何协作）→ `docs/architecture/`
-- **前端架构**（DDD、状态管理）→ `kiki_web/docs/architecture/`
+- **前端架构**（DDD、状态管理）→ `kiki_flutter/docs/architecture/`
 - **后端架构**（分层、模块）→ `kiki_server/docs/architecture/`
 
 ### 规则 4：工程体系 → docs/engineering/
@@ -108,7 +108,7 @@ kiki_chain/                         # 项目根目录
 
 1. **先写接口文档** → `docs/api/endpoints/new-feature.md`
 2. **后端实现** → 代码在 `kiki_server/`，实现说明在 `kiki_server/docs/implementation/`
-3. **前端调用** → 代码在 `kiki_web/`，使用说明在 `kiki_web/docs/`
+3. **前端调用** → 代码在 `kiki_flutter/`，使用说明在 `kiki_flutter/docs/`
 
 ### 场景 2：修改现有接口
 
@@ -124,7 +124,7 @@ cat docs/api/endpoints/{module}.md
 
 # 步骤 2：如果需要实现细节
 cat kiki_server/docs/implementation/{feature}.md  # 后端实现
-cat kiki_web/docs/{feature}.md                    # 前端使用
+cat kiki_flutter/docs/{feature}.md                    # 前端使用
 ```
 
 ## ⚠️ 重要约定
@@ -147,7 +147,7 @@ cat kiki_web/docs/{feature}.md                    # 前端使用
 
 - "查找 XXX 接口定义" → 去 `docs/api/endpoints/`
 - "查看后端如何实现" → 去 `kiki_server/docs/`
-- "查看前端如何使用" → 去 `kiki_web/docs/`
+- "查看前端如何使用" → 去 `kiki_flutter/docs/`
 - "查看整体架构" → 去 `docs/architecture/`
 - "更新 API 文档" → 更新 `docs/api/endpoints/`
 - "判断文件放哪里/迁移数据库目录/改部署脚本/加 CI 门禁" → 先读 `docs/engineering/README.md`

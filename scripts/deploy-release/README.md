@@ -161,3 +161,5 @@ DEPLOY_POSTGRES_HOST_PORT="15432"
 1. 先用 deploy-release 完成一次灰度部署并验证
 2. 通过域名切流验证稳定性
 3. 确认无引用后再删除旧 deploy/database 目录
+
+后端容器使用 Bash 请求容器内的 `http://127.0.0.1:8001/health`，HTTP 200 表示健康。宿主机通过 profile 中的 `DEPLOY_BACKEND_HOST_PORT` 访问该端点。

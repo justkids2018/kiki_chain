@@ -5,8 +5,6 @@ kiki_flutter/build/
 kiki_flutter/android/build/
 kiki_flutter/android/app/.cxx/
 kiki_flutter/tools/image_region_generator/.venv/
-kiki_flutter/app/ios/Flutter/Generated.xcconfig
-kiki_flutter/app/ios/Flutter/flutter_export_environment.sh
 kiki_admin/node_modules/
 kiki_admin/dist/
 kiki_admin/.vite/
@@ -35,3 +33,9 @@ docs/tts/model_data_backup/
 # Local HTTPS certificates (never commit private keys)
 product_family/hikiki/https/
 local-secrets/certificates/
+
+.secrets/
+kiki_ios/.swiftpm/
+kiki_flutter/android/.kotlin/
+kiki_flutter/tools/mcp/figma/node_modules/
+kiki_flutter/tools/mcp/figma/.env

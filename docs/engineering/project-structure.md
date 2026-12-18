@@ -15,10 +15,13 @@
 | Flutter 用户端 | `kiki_flutter/` | 用户端代码、资源、前端专属文档 |
 | 原生 iOS 客户端 | `kiki_ios/` | SwiftUI 代码、资源和独立发布工程 |
 | 管理后台 | `kiki_admin/` | Admin 代码、资源、前端专属文档 |
+| 产品静态站 | `kiki_product_html/` | 官网、下载页和静态资源 |
 | 部署编排 | `scripts/deploy-release/` | 镜像发布、远端同步、compose、nginx、profile |
 | 本地开发编排 | `scripts/local_dev/` | 本地启动、停止、迁移、日志、状态 |
 | 工程体系规则 | `docs/engineering/` | 可迁移到新项目的工程规范 |
 | 部署运维文档 | `docs/deployment/` | 当前项目发布说明、运行手册、云厂商接入 |
+
+Flutter 工程入口为 `kiki_flutter/lib/main.dart`。Figma MCP 工具统一放在 `kiki_flutter/tools/mcp/figma/`，在该目录运行 `npm ci` 安装依赖，使用本地 `.env` 配置。
 
 ## 根 `docs/` 的边界
 

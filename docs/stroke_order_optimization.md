@@ -17,24 +17,24 @@ python3 scripts/download_stroke_data.py
 ```
 
 **脚本会：**
-- 扫描 `kiki_web/assets/data/` 目录中的所有 JSON 文件
+- 扫描 `kiki_flutter/assets/data/` 目录中的所有 JSON 文件
 - 提取所有汉字
-- 从 CDN 下载笔顺数据到 `kiki_web/assets/data/stroke_order/`
+- 从 CDN 下载笔顺数据到 `kiki_flutter/assets/data/stroke_order/`
 
 ### 2. 验证下载结果
 
 ```bash
 # 查看下载了多少个汉字
-ls kiki_web/assets/data/stroke_order/*.json | wc -l
+ls kiki_flutter/assets/data/stroke_order/*.json | wc -l
 
 # 查看文件大小
-du -sh kiki_web/assets/data/stroke_order/
+du -sh kiki_flutter/assets/data/stroke_order/
 ```
 
 ### 3. 运行 Flutter 应用
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 
 # 清理并重新构建
 flutter clean

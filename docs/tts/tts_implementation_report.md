@@ -6,7 +6,7 @@
 
 ### 1. 新增文件
 
-- `kiki_web/lib/presentation/pages/interactive_image/services/cloud_tts_service.dart`
+- `kiki_flutter/lib/presentation/pages/interactive_image/services/cloud_tts_service.dart`
   - 云 TTS 服务类
   - 支持 Edge TTS 和 Azure TTS
   - 实现音频缓存（24 小时过期，100MB 限制）
@@ -14,11 +14,11 @@
 
 ### 2. 修改文件
 
-- `kiki_web/lib/presentation/pages/interactive_image/services/text_to_speech_service.dart`
+- `kiki_flutter/lib/presentation/pages/interactive_image/services/text_to_speech_service.dart`
   - 集成 CloudTtsService
   - 实现三层降级：Edge TTS → Azure TTS → 系统 TTS
 
-- `kiki_web/pubspec.yaml`
+- `kiki_flutter/pubspec.yaml`
   - 添加依赖：`crypto: ^3.0.3`
   - 添加依赖：`http: ^1.1.0`
 

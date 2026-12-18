@@ -67,11 +67,11 @@
 5. **user_learning_records** - 用户学习记录表
 6. **user_favorites** - 用户收藏表
 
-详细的数据库架构请参考：`../kiki_web/doc/sql/schema.md`
+详细的数据库架构请参考：`../kiki_flutter/doc/sql/schema.md`
 
 ## 初始化数据
 
-数据库启动时会自动执行 `../kiki_web/doc/sql/init.sql` 脚本，包含：
+数据库启动时会自动执行 `../kiki_flutter/doc/sql/init.sql` 脚本，包含：
 
 - 创建所有表结构
 - 创建索引

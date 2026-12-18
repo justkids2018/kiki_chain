@@ -11,7 +11,7 @@
 **发现的问题**：
 - ❌ 根目录：`doc/` 存在（应该全部内容迁移到 `docs/`）
 - ❌ kiki_server：`kiki_server/doc/` 存在
-- ❌ kiki_web：`kiki_web/doc/` 存在
+- ❌ kiki_flutter：`kiki_flutter/doc/` 存在
 
 #### 2. API 文档位置混乱
 
@@ -20,7 +20,7 @@
 **发现的问题**：
 - ❌ `doc/api/` 下有旧的 API 文档（已部分迁移但原文件未删除）
 - ❌ `kiki_server/doc/api/` 有后端 API 文档（应该是实现说明，不应该放在 api/ 下）
-- ❌ `kiki_web/doc/api/` 有前端 API 文档（前端不应该定义 API）
+- ❌ `kiki_flutter/doc/api/` 有前端 API 文档（前端不应该定义 API）
 
 #### 3. 文档分类不清晰
 
@@ -36,9 +36,9 @@
 
 ### 阶段 1：迁移子项目 doc/ 到 docs/
 
-#### 任务 1.1：kiki_web/doc/ → kiki_web/docs/
+#### 任务 1.1：kiki_flutter/doc/ → kiki_flutter/docs/
 ```bash
-git mv kiki_web/doc kiki_web/docs
+git mv kiki_flutter/doc kiki_flutter/docs
 ```
 
 **内容**：
@@ -95,14 +95,14 @@ grep -r "doc/" --include="*.md" --include="*.dart" --include="*.rs"
 
 #### 任务 3.2：更新引用路径
 - 将 `doc/` 改为 `docs/`
-- 将 `kiki_web/doc/` 改为 `kiki_web/docs/`
+- 将 `kiki_flutter/doc/` 改为 `kiki_flutter/docs/`
 - 将 `kiki_server/doc/` 改为 `kiki_server/docs/`
 
 ## ⚠️ 注意事项
 
 ### 1. API 文档特别处理
 
-**kiki_web/doc/api/** 和 **kiki_server/doc/api/**：
+**kiki_flutter/doc/api/** 和 **kiki_server/doc/api/**：
 - 需要逐个检查内容
 - 如果是接口定义 → 移到 `docs/api/endpoints/`
 - 如果是实现说明 → 移到对应子项目的 `docs/implementation/`
@@ -117,7 +117,7 @@ git mv doc/business docs/business
 ### 3. 渐进式迁移
 
 建议分批次提交，而不是一次性全部迁移：
-1. 先迁移子项目（kiki_web, kiki_server）
+1. 先迁移子项目（kiki_flutter, kiki_server）
 2. 再迁移根目录
 3. 最后更新引用和清理
 
@@ -125,7 +125,7 @@ git mv doc/business docs/business
 
 | 任务 | 文件数 | 预估时间 | 风险 |
 |------|--------|----------|------|
-| kiki_web/doc/ 迁移 | ~20 | 10分钟 | 低 |
+| kiki_flutter/doc/ 迁移 | ~20 | 10分钟 | 低 |
 | kiki_server/doc/ 迁移 | ~10 | 5分钟 | 低 |
 | 根目录 doc/ 整理 | ~30 | 15分钟 | 中 |
 | 更新引用路径 | 未知 | 10分钟 | 中 |
@@ -145,7 +145,7 @@ git mv doc/business docs/business
 
 建议按以下顺序执行：
 1. **先做备份**：确保有 git commit 记录
-2. **迁移子项目**：kiki_web/doc/ 和 kiki_server/doc/
+2. **迁移子项目**：kiki_flutter/doc/ 和 kiki_server/doc/
 3. **整理根目录**：doc/ 内容分类迁移
 4. **更新引用**：查找并替换所有旧路径
 5. **验证测试**：确保一切正常

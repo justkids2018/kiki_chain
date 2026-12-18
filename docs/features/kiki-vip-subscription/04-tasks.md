@@ -32,7 +32,7 @@
 
 - Files:
   - `kiki_server/src/adapters/http/scene/dtos.rs`
-  - `kiki_web/lib/domain/entities/scene.dart`
+  - `kiki_flutter/lib/domain/entities/scene.dart`
 - Work:
   - Add `is_free`, `requires_vip`, `is_locked` fields.
   - Keep compatibility for API paywall metadata.
@@ -43,9 +43,9 @@
 ## Task 04: Frontend Subscription Data And Payment Manager
 
 - Files:
-  - `kiki_web/lib/domain/entities/subscription.dart`
-  - `kiki_web/lib/data/services/api/subscription_api_service.dart`
-  - `kiki_web/lib/core/services/payment/payment_manager.dart`
+  - `kiki_flutter/lib/domain/entities/subscription.dart`
+  - `kiki_flutter/lib/data/services/api/subscription_api_service.dart`
+  - `kiki_flutter/lib/core/services/payment/payment_manager.dart`
 - Work:
   - Add repository/service/models.
   - Add extensible payment manager and adapters.
@@ -55,10 +55,10 @@
 ## Task 05: Frontend Subscription UI And Navigation Guard
 
 - Files:
-  - `kiki_web/lib/presentation/features/subscription/...`
-  - `kiki_web/lib/presentation/controllers/home_controller.dart`
-  - `kiki_web/lib/presentation/widgets/category_card.dart`
-  - `kiki_web/lib/presentation/widgets/profile_tab.dart`
+  - `kiki_flutter/lib/presentation/features/subscription/...`
+  - `kiki_flutter/lib/presentation/controllers/home_controller.dart`
+  - `kiki_flutter/lib/presentation/widgets/category_card.dart`
+  - `kiki_flutter/lib/presentation/widgets/profile_tab.dart`
   - route/service wiring files
 - Work:
   - Add card-style subscription page.

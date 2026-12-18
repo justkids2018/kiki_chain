@@ -65,7 +65,7 @@
 
 中文音色 `sid` 在以下文件设置：
 
-1. `kiki_web/lib/core/speech/local_speech_service.dart`
+1. `kiki_flutter/lib/core/speech/local_speech_service.dart`
 
 对应常量：
 

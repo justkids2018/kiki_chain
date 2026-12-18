@@ -12,7 +12,8 @@
 | 后端数据库 | `kiki_server/database/` | 初始化、迁移、schema 快照和数据库说明 |
 | 后端实现 | `kiki_server/src/` | Rust/Axum/sqlx 业务实现 |
 | 后端实现文档 | `kiki_server/docs/` | 后端内部实现说明，不替代 API 契约 |
-| Flutter 用户端 | `kiki_web/` | 用户端代码、资源、前端专属文档 |
+| Flutter 用户端 | `kiki_flutter/` | 用户端代码、资源、前端专属文档 |
+| 原生 iOS 客户端 | `kiki_ios/` | SwiftUI 代码、资源和独立发布工程 |
 | 管理后台 | `kiki_admin/` | Admin 代码、资源、前端专属文档 |
 | 部署编排 | `scripts/deploy-release/` | 镜像发布、远端同步、compose、nginx、profile |
 | 本地开发编排 | `scripts/local_dev/` | 本地启动、停止、迁移、日志、状态 |
@@ -36,7 +37,7 @@
 子项目 `docs/` 只放内部实现细节：
 
 - `kiki_server/docs/`：后端模块设计、实现细节、内部排障。
-- `kiki_web/docs/`：Flutter 架构、组件、页面、资源生产流程。
+- `kiki_flutter/docs/`：Flutter 架构、组件、页面、资源生产流程。
 - `kiki_admin/docs/`：Admin 内部说明。
 
 子项目文档不能定义跨端 API 契约。

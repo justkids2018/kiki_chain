@@ -32,7 +32,7 @@ docs/
 |---------|---------|------|
 | **API 接口定义** | `docs/api/` | ⭐ 前后端共享契约，最重要 |
 | 后端实现文档 | `kiki_server/docs/` | 后端代码实现细节 |
-| 前端实现文档 | `kiki_web/docs/` | 前端代码实现细节 |
+| 前端实现文档 | `kiki_flutter/docs/` | 前端代码实现细节 |
 | 整体架构 | `docs/architecture/` | 系统级架构设计 |
 | 工程体系 | `docs/engineering/` | 目录归属、数据库、部署、CI、Agent 协作规则 |
 | 部署运维 | `docs/deployment/` | 部署流程、配置 |
@@ -77,6 +77,6 @@ docs/
 
 | 项目 | 路径 | 技术栈 |
 |------|------|--------|
-| 移动端 | `kiki_web/` | Flutter (Clean Architecture + GetX) |
+| 移动端 | `kiki_flutter/` | Flutter (Clean Architecture + GetX) |
 | 后端 | `kiki_server/` | Rust (Axum + sqlx + PostgreSQL) |
 | 管理后台 | `kiki_admin/` | Vue 3 + Vite |

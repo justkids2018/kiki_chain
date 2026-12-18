@@ -13,7 +13,7 @@
 - 线上后端日志：注册请求体包含 `"role_type": 0`。
 - 线上后端日志：`new row for relation "users" violates check constraint "chk_users_role_type"`。
 - 线上数据库约束：`CHECK ((role_type = ANY (ARRAY[1, 2])))`。
-- 前端代码：`kiki_web/lib/data/services/api/auth_api_service.dart` 曾在注册请求中固定传 `role_type: 0`。
+- 前端代码：`kiki_flutter/lib/data/services/api/auth_api_service.dart` 曾在注册请求中固定传 `role_type: 0`。
 
 ## Affected Scope
 

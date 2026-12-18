@@ -23,8 +23,8 @@ Can't acquire next buffer. Already acquired max frames 5 max:3 + 2
 
 ## Affected Scope
 
-- `kiki_web/lib/presentation/pages/home_page.dart`
-- `kiki_web/lib/presentation/widgets/category_card.dart`
+- `kiki_flutter/lib/presentation/pages/home_page.dart`
+- `kiki_flutter/lib/presentation/widgets/category_card.dart`
 
 ## Patch Plan
 
@@ -40,7 +40,7 @@ Can't acquire next buffer. Already acquired max frames 5 max:3 + 2
 ## Verification Plan
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 flutter analyze
 flutter test
 ```

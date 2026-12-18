@@ -37,9 +37,9 @@
 
 下次直接使用步骤：
 
-1. 清空 `kiki_web/assets/tts_models/`
+1. 清空 `kiki_flutter/assets/tts_models/`
 2. 解压 `tts_models_runtime_real_latest.tar.gz`
-3. 将解压目录下内容覆盖到 `kiki_web/assets/tts_models/`
+3. 将解压目录下内容覆盖到 `kiki_flutter/assets/tts_models/`
 
 该包约 164MB，包含真实 onnx 二进制，不是 LFS 指针文本。
 
@@ -65,7 +65,7 @@
 
 ## 4. 打包策略改动
 
-已更新 `kiki_web/pubspec.yaml`：
+已更新 `kiki_flutter/pubspec.yaml`：
 
 1. 删除 `assets/tts_models/` 及大范围目录声明。
 2. 改为上述最小文件白名单。
@@ -80,13 +80,13 @@
 说明：
 
 1. 早期看到约 2.8MB，是因为 onnx 还是 LFS 指针文件（文本占位），不是真实模型。
-2. 现在已替换为真实 onnx，当前 `kiki_web/assets/tts_models` 目录约 192MB（以当前工作区实际文件为准）。
+2. 现在已替换为真实 onnx，当前 `kiki_flutter/assets/tts_models` 目录约 192MB（以当前工作区实际文件为准）。
 
 ## 6. 回滚方式
 
 如需回滚为全量模型：
 
-1. 清空 `kiki_web/assets/tts_models/`
+1. 清空 `kiki_flutter/assets/tts_models/`
 2. 用以下任一完整备份覆盖回去：
 	- `docs/tts/model_data_backup/tts_models_full_20260515/`
 	- `docs/tts/model_data_backup/tts_models_full_copy_20260515/`

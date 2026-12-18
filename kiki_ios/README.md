@@ -1,6 +1,6 @@
 # Kiki iOS 原生工程 (SwiftUI)
 
-基于 SwiftUI + Swift Concurrency 构建的纯原生 Kiki iOS 客户端，全面对齐 `kiki_server` 接口体系（`docs/api/`）与 `kiki_web` (Flutter) 的核心功能。
+基于 SwiftUI + Swift Concurrency 构建的纯原生 Kiki iOS 客户端，全面对齐 `kiki_server` 接口体系（`docs/api/`）与 `kiki_flutter` (Flutter) 的核心功能。
 
 ## 目录架构
 
@@ -46,7 +46,7 @@ kiki_ios/
 
 ## Flutter 功能迁移状态
 
-迁移以 `kiki_web` 的实际用户功能为对照，当前完成情况和明确缺口见 [docs/feature-parity.md](docs/feature-parity.md)。StoreKit 2 已接入但待 App Store Connect 商品与 sandbox 验证；资料编辑、帮助反馈、关于入口已补；界面完整本地化和学习档案周/月视图仍有缺口，语言偏好目前只保存设置。服务端尚未校验 Apple JWS 凭证，真实收费上线前需补齐后端验签。
+迁移以 `kiki_flutter` 的实际用户功能为对照，当前完成情况和明确缺口见 [docs/feature-parity.md](docs/feature-parity.md)。StoreKit 2 已接入但待 App Store Connect 商品与 sandbox 验证；资料编辑、帮助反馈、关于入口已补；界面完整本地化和学习档案周/月视图仍有缺口，语言偏好目前只保存设置。服务端尚未校验 Apple JWS 凭证，真实收费上线前需补齐后端验签。
 
 ## 在 Xcode 中运行 iOS App
 

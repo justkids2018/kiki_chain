@@ -12,7 +12,7 @@ The new print dependency was added at a version that is newer than the project's
 
 - User-provided resolver error: current Dart SDK is `3.6.2`.
 - User-provided resolver suggestion: use `printing:^5.14.3`.
-- Affected file: `kiki_web/pubspec.yaml`.
+- Affected file: `kiki_flutter/pubspec.yaml`.
 
 ## Affected Scope
 
@@ -31,7 +31,7 @@ Low. The feature uses stable `Printing.layoutPdf`, which is available in the 5.1
 ## Verification Plan
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 flutter pub get
 flutter analyze
 flutter test

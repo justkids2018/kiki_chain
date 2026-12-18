@@ -6,7 +6,7 @@
 这份文档把两件事合在一起讲清楚：
 
 1. 官方 flutter-examples 的标准用法是什么
-2. 在本项目 kiki_web 里应该如何稳定落地
+2. 在本项目 kiki_flutter 里应该如何稳定落地
 
 目标是让你后续新增语言、换模型、排查无声问题时，都按同一套规则执行。
 
@@ -134,7 +134,7 @@ https://github.com/k2-fsa/sherpa-onnx/tree/master/flutter-examples
 
 在项目根目录执行：
 
-    cd kiki_web
+    cd kiki_flutter
     bash scripts/download_tts_models.sh
 
 脚本默认从 tts-models 标签下载：
@@ -201,7 +201,7 @@ https://github.com/k2-fsa/sherpa-onnx/tree/master/flutter-examples
 
 ## 10. 你现在可以直接执行的最短路径
 
-1. 在 kiki_web 下运行脚本补齐英文模型
+1. 在 kiki_flutter 下运行脚本补齐英文模型
 2. 重新启动应用（非 hot reload）
 3. 在学习卡片里分别测试中文和英文朗读
 4. 若英文仍无声，按第 8 节逐项排查并抓日志

@@ -79,7 +79,7 @@ jobs:
           cache: true
 
       - name: Flutter pub get
-        working-directory: kiki_web
+        working-directory: kiki_flutter
         run: flutter pub get
 
       - name: Prepare Android signing files
@@ -97,9 +97,9 @@ jobs:
             exit 1
           fi
 
-          echo "${ANDROID_KEYSTORE_BASE64}" | base64 --decode > kiki_web/ci_release.jks
+          echo "${ANDROID_KEYSTORE_BASE64}" | base64 --decode > kiki_flutter/ci_release.jks
 
-          cat > kiki_web/android/key.properties <<EOF
+          cat > kiki_flutter/android/key.properties <<EOF
           storePassword=${ANDROID_STORE_PASSWORD}
           keyPassword=${ANDROID_KEY_PASSWORD}
           keyAlias=${ANDROID_KEY_ALIAS}
@@ -107,14 +107,14 @@ jobs:
           EOF
 
       - name: Build Android APK (release)
-        working-directory: kiki_web
+        working-directory: kiki_flutter
         run: |
           flutter build apk --release \
             --build-name "${{ steps.meta.outputs.full_version }}" \
             --build-number "${{ steps.meta.outputs.build_num_dec }}"
 
       - name: Build Android App Bundle (release)
-        working-directory: kiki_web
+        working-directory: kiki_flutter
         run: |
           flutter build appbundle --release \
             --build-name "${{ steps.meta.outputs.full_version }}" \
@@ -179,7 +179,7 @@ jobs:
           domain = os.environ["QINIU_DOMAIN"].strip()
           prefix = os.environ.get("QINIU_DOWNAPP_PREFIX", "download/hikiki").strip("/")
 
-          apk_path = Path("kiki_web/build/app/outputs/flutter-apk/app-release.apk")
+          apk_path = Path("kiki_flutter/build/app/outputs/flutter-apk/app-release.apk")
           if not apk_path.exists():
             raise SystemExit(f"APK not found: {apk_path}")
 
@@ -302,14 +302,14 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.meta.outputs.artifact_prefix }}-apk
-          path: kiki_web/build/app/outputs/flutter-apk/app-release.apk
+          path: kiki_flutter/build/app/outputs/flutter-apk/app-release.apk
           if-no-files-found: error
 
       - name: Upload AAB artifact
         uses: actions/upload-artifact@v4
         with:
           name: ${{ steps.meta.outputs.artifact_prefix }}-aab
-          path: kiki_web/build/app/outputs/bundle/release/app-release.aab
+          path: kiki_flutter/build/app/outputs/bundle/release/app-release.aab
           if-no-files-found: error
 
       - name: Upload build summary artifact

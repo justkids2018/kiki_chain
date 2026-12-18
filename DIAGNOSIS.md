@@ -15,10 +15,10 @@ The two workflows fail for different reasons. Android is a real package-build fa
 - Android run #57 succeeded on 2026-08-10 with Flutter 3.44.9; its log warned that Gradle 8.11.1 would soon become unsupported.
 - Android run #64 failed on 2026-09-04 with Flutter 3.47.2 and the explicit message: `Your project's Gradle version (8.11.1) is lower than Flutter's minimum supported version of 8.14.0`.
 - At the time of failure, `.github/workflows/android-release.yml` selected `channel: stable` without pinning a Flutter version.
-- `kiki_web/android/gradle/wrapper/gradle-wrapper.properties` pins Gradle 8.11.1.
+- `kiki_flutter/android/gradle/wrapper/gradle-wrapper.properties` pins Gradle 8.11.1.
 - iOS run #59 completed `Build Flutter iOS app without signing`, `Archive and export IPA with manual signing`, and `Locate IPA` successfully.
 - TestFlight then returned validation code `90474`, requiring portrait, upside-down portrait, landscape-left, and landscape-right orientations for iPad multitasking.
-- `kiki_web/ios/Runner/Info.plist` declares only `UIInterfaceOrientationLandscapeLeft` and `UIInterfaceOrientationLandscapeRight` for iPad, while the Xcode project targets both iPhone and iPad (`TARGETED_DEVICE_FAMILY = "1,2"`).
+- `kiki_flutter/ios/Runner/Info.plist` declares only `UIInterfaceOrientationLandscapeLeft` and `UIInterfaceOrientationLandscapeRight` for iPad, while the Xcode project targets both iPhone and iPad (`TARGETED_DEVICE_FAMILY = "1,2"`).
 - Android signing preparation and iOS signing/export succeeded, ruling out missing signing secrets as the direct cause of these runs.
 
 ## Affected Scope

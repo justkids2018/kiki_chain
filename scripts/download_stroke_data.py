@@ -86,7 +86,7 @@ def main():
     project_root = Path(__file__).parent.parent
 
     # 输出目录
-    output_dir = project_root / 'kiki_web' / 'assets' / 'data' / 'stroke_order'
+    output_dir = project_root / 'kiki_flutter' / 'assets' / 'data' / 'stroke_order'
     output_dir.mkdir(parents=True, exist_ok=True)
 
     print("=" * 60)
@@ -97,7 +97,7 @@ def main():
     all_characters = set()
 
     # 扫描 assets/data 目录中的 JSON 文件
-    data_dir = project_root / 'kiki_web' / 'assets' / 'data'
+    data_dir = project_root / 'kiki_flutter' / 'assets' / 'data'
     if data_dir.exists():
         for json_file in data_dir.rglob('*.json'):
             chars = extract_characters_from_json(str(json_file))

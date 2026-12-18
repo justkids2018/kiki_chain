@@ -61,7 +61,7 @@
 ### 已创建的文件
 
 ```
-kiki_web/assets/data/stroke_order/
+kiki_flutter/assets/data/stroke_order/
 ├── 4e00.json (一)
 ├── 4e01.json (丁)
 ├── 4e03.json (七)
@@ -80,13 +80,13 @@ docs/
 ### 修改的文件
 
 ```
-kiki_web/lib/presentation/pages/interactive_image/services/
+kiki_flutter/lib/presentation/pages/interactive_image/services/
 └── stroke_order_service.dart        # 添加 Assets 读取
 
-kiki_web/lib/presentation/pages/interactive_image/
+kiki_flutter/lib/presentation/pages/interactive_image/
 └── interactive_image_controller.dart # 添加场景级预加载
 
-kiki_web/
+kiki_flutter/
 └── pubspec.yaml                      # 声明 assets
 ```
 
@@ -97,7 +97,7 @@ kiki_web/
 ### 1. 运行 App
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 flutter run
 ```
 
@@ -155,7 +155,7 @@ python3 scripts/download_stroke_data.py
 
 ```bash
 # 删除旧数据
-rm -rf kiki_web/assets/data/stroke_order/*.json
+rm -rf kiki_flutter/assets/data/stroke_order/*.json
 
 # 重新下载
 python3 scripts/download_common_characters.py --count 1000

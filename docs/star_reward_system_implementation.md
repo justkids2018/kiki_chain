@@ -179,7 +179,7 @@ cargo run --release
 
 ### 第3步：前端集成
 ```bash
-cd kiki_web
+cd kiki_flutter
 
 # 安装依赖（如果需要dio）
 flutter pub add dio
@@ -314,10 +314,10 @@ InteractiveImageController({
 - `kiki_server/src/framework/bootstrap/routes/mobile.rs` (已更新)
 
 ### 前端 (Flutter)
-- `kiki_web/lib/data/models/learning/scene_progress.dart`
-- `kiki_web/lib/data/services/learning/learning_progress_service.dart`
-- `kiki_web/lib/presentation/pages/interactive_image/interactive_image_controller.dart` (已更新)
-- `kiki_web/lib/presentation/pages/interactive_image/interactive_image_page.dart` (已更新)
+- `kiki_flutter/lib/data/models/learning/scene_progress.dart`
+- `kiki_flutter/lib/data/services/learning/learning_progress_service.dart`
+- `kiki_flutter/lib/presentation/pages/interactive_image/interactive_image_controller.dart` (已更新)
+- `kiki_flutter/lib/presentation/pages/interactive_image/interactive_image_page.dart` (已更新)
 - `assets/audio/star_1.mp3`
 - `assets/audio/star_2.mp3`
 - `assets/audio/star_3_complete.mp3`

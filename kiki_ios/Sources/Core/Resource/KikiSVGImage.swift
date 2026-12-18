@@ -1,7 +1,7 @@
 import SwiftUI
 import WebKit
 
-/// Renders the original SVG UI artwork from kiki_web without replacing it with SF Symbols.
+/// Renders the original SVG UI artwork from kiki_flutter without replacing it with SF Symbols.
 struct KikiSVGImage: UIViewRepresentable {
     let name: String
 

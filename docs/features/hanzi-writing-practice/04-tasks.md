@@ -4,12 +4,12 @@
 
 影响文件：
 
-- `kiki_web/lib/presentation/pages/interactive_image/interactive_image_page.dart`
-- `kiki_web/lib/presentation/pages/interactive_image/interactive_image_controller.dart`
-- `kiki_web/lib/config/app_routes.dart`
-- `kiki_web/lib/core/constants/app_constants.dart`
-- `kiki_web/lib/presentation/features/writing_practice/pages/writing_practice_page.dart`
-- `kiki_web/lib/presentation/features/writing_practice/widgets/traceable_tianzi_cell.dart`
+- `kiki_flutter/lib/presentation/pages/interactive_image/interactive_image_page.dart`
+- `kiki_flutter/lib/presentation/pages/interactive_image/interactive_image_controller.dart`
+- `kiki_flutter/lib/config/app_routes.dart`
+- `kiki_flutter/lib/core/constants/app_constants.dart`
+- `kiki_flutter/lib/presentation/features/writing_practice/pages/writing_practice_page.dart`
+- `kiki_flutter/lib/presentation/features/writing_practice/widgets/traceable_tianzi_cell.dart`
 
 验证：
 
@@ -21,8 +21,8 @@
 
 影响文件：
 
-- `kiki_web/pubspec.yaml`
-- `kiki_web/lib/presentation/features/writing_practice/services/writing_practice_print_service.dart`
+- `kiki_flutter/pubspec.yaml`
+- `kiki_flutter/lib/presentation/features/writing_practice/services/writing_practice_print_service.dart`
 
 验证：
 

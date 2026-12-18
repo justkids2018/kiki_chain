@@ -14,9 +14,9 @@
 
 对应关键代码：
 
-- `kiki_web/lib/core/speech/model_download_manager.dart`
-- `kiki_web/lib/core/speech/local_speech_service.dart`
-- `kiki_web/lib/core/speech/sherpa_tts_engine.dart`
+- `kiki_flutter/lib/core/speech/model_download_manager.dart`
+- `kiki_flutter/lib/core/speech/local_speech_service.dart`
+- `kiki_flutter/lib/core/speech/sherpa_tts_engine.dart`
 
 ## 模型目录约定
 
@@ -30,7 +30,7 @@
 在项目根目录执行：
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 bash scripts/download_tts_models.sh
 ```
 

@@ -28,7 +28,7 @@ npm run build
 Exit Code: 0
 
 ```bash
-cd kiki_web
+cd kiki_flutter
 /Users/qisd/Documents/android/flutter_sdk/bin/flutter analyze --no-pub lib/presentation/controllers/scene_list_controller.dart
 ```
 

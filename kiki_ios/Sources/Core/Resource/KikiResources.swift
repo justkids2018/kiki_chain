@@ -62,7 +62,7 @@ public enum KikiResources {
                bundle.url(forResource: cleanName, withExtension: "json", subdirectory: "Resources")
     }
 
-    /// Read and normalize the flat or grouped hotspot JSON used by kiki_flutter.
+    /// Read and normalize the flat or grouped hotspot JSON used by kiki_web.
     public static func interactiveRegions(named name: String) -> [InteractiveRegion] {
         guard let url = sceneDataURL(named: name),
               let data = try? Data(contentsOf: url),

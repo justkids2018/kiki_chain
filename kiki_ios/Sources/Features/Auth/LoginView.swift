@@ -1,7 +1,7 @@
 import SwiftUI
 import WebKit
 
-/// Native SwiftUI recreation of kiki_flutter's shared landscape login/register page.
+/// Native SwiftUI recreation of kiki_web's shared landscape login/register page.
 public struct LoginView: View {
     @ObservedObject private var authViewModel = AuthViewModel.shared
 

@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// Native port of kiki_flutter's growth-map scene list and landscape preview pane.
+/// Native port of kiki_web's growth-map scene list and landscape preview pane.
 @MainActor
 public struct GrowthMapView: View {
     let category: SceneCategory

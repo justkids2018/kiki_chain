@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Just Value · 个人投资研究工作台 | 奇思蔓想</title>
+<meta name="description" content="复制大师的智慧，建立自己的投资体系。查看桌面端界面，下载 Apple 芯片 Mac 或 Windows x64 版本。">
+<link rel="icon" href="icon.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<header>
+  <a class="brand" href="#top"><img src="icon.svg" width="36" height="36" alt="">Just Value</a>
+  <nav aria-label="页内导航"><a href="#masters">投资理念</a><a href="#system">投资体系</a><a href="#app">产品截图</a></nav>
+  <a id="back" href="../index.html">←　奇思蔓想</a>
+</header>
+<main>
+<section class="hero">
+  <div class="wrap">
+    <a class="hero-shot" href="#app" aria-label="查看持仓分析客户端截图"><img src="analysis.webp" alt="持仓分析示例，六个行业中软件服务占 28.6%" fetchpriority="high"></a>
+    <div class="intro">
+      <div class="label">01　/　AI 投资研究工作台</div>
+      <h1>复制大师的智慧，<br><em>建立自己的投资体系。</em></h1>
+      <p>把大师的智慧、你的投资原则和不为清单放在一起。<br>从选股到买卖复盘，让 AI 帮你检查每一步的判断。</p>
+
+    </div>
+  </div>
+<div id="masters" class="wrap">
+  <h2>五位大师，五种视角</h2>
+  <div class="masters" role="group" aria-label="选择投资理念">
+    <button aria-pressed="true" data-principle="竞争优势要经得起时间检验。" data-question="标的 A 的客户为什么愿意留下？" data-evidence="对照客户续约率和提价后的流失率。">
+      <svg viewBox="0 0 40 40"><path d="M5 33h30M8 29V9h5v5h5V9h5v5h5V9h5v20M16 33v-8a4 4 0 0 1 8 0v8"/></svg>巴菲特<small>竞争壁垒</small>
+    </button>
+    <button aria-pressed="false" data-principle="先想清楚，什么会让判断失败。" data-question="哪种风险可能让标的 A 永久受损？" data-evidence="检验大客户流失后，经营现金流能否覆盖固定成本。">
+      <svg viewBox="0 0 40 40"><path d="M6 14h27l-8-8m8 20H6l8 8"/></svg>查理·芒格<small>逆向思考</small>
+    </button>
+    <button aria-pressed="false" data-principle="只在自己理解的范围内判断。" data-question="我能讲清标的 A 是如何赚钱的吗？" data-evidence="拆开收入来源和主要成本，标出还需要查证的假设。">
+      <svg viewBox="0 0 40 40"><circle cx="20" cy="20" r="15"/><path d="m27 12-4 11-11 5 5-11Z"/></svg>李录<small>能力圈</small>
+    </button>
+    <button aria-pressed="false" data-principle="理解生意，也理解经营它的人。" data-question="标的 A 的增长能转化为现金吗？" data-evidence="对比利润、回款和应收账款，核实增长的质量。">
+      <svg viewBox="0 0 40 40"><path d="m3 15 5-9h24l5 9a6 6 0 0 1-11 3 7 7 0 0 1-12 0 6 6 0 0 1-11-3ZM7 22v11h26V22M16 33v-8h8v8"/></svg>段永平<small>商业模式</small>
+    </button>
+    <button aria-pressed="false" data-principle="关注需求能否长期持续。" data-question="客户缩减预算时，还会购买这项服务吗？" data-evidence="对照不同周期的续费和订单，区分刚需与短期增长。">
+      <svg viewBox="0 0 40 40"><path d="M5 31h30M8 25v-5m8 5V15m8 10V9m8 16V5"/></svg>林园<small>需求持续性</small>
+    </button>
+  </div>
+  <p id="masterHint" aria-live="polite"></p>
+</div>
+</section>
+<section id="system">
+<div class="wrap">
+  <div class="label">02　/　投资体系</div>
+  <h2>复制大师，<wbr>写下自己的投资宪法</h2>
+  <div class="map">
+    <div class="sources">
+      <article><small>大师投资理念</small><h3 id="angle"></h3><p id="principle"></p></article>
+      <article><small>我的投资原则</small><h3>什么值得买？</h3><p>只研究能力圈内、收入能持续转化为现金的生意。</p></article>
+      <article><small>我的不为清单</small><h3>什么坚决不碰？</h3><p>看不懂盈利模式不买，不因股价上涨而追入。</p></article>
+    </div>
+    <div class="join"><span>我的投资宪法</span></div>
+    <div class="screening">
+      <h3>个股筛选</h3>
+      <p>逐一核对商业模式、竞争优势和个人底线。</p>
+      <ul><li>触碰底线 → 排除</li><li>证据不足 → 观察</li><li>符合原则 → 进入候选</li></ul>
+    </div>
+    <div class="next">↓　点击各阶段，查看标的 A 的决策示例</div>
+    <div class="steps" role="group" aria-label="查看各阶段的判断示例">
+      <button aria-pressed="true" data-title="筛选 · 标的 A" data-text="假设收入在增长，但客户留存和回款情况都不清楚。先列入观察，等证据补齐。">选股<small>买什么</small></button>
+      <button aria-pressed="false" data-title="买入 · 条件与仓位" data-text="假设续约和回款已核实。写下估值区间、安全边际和仓位上限，价格不合适就继续等。">买入<small>何时买、买多少</small></button>
+      <button aria-pressed="false" data-title="持有 · 跟踪原始假设" data-text="买入时看重的是客户黏性和稳定现金流。新财报出来后，逐项对照续约率、应收账款和经营现金流。">持有<small>理由还成立吗</small></button>
+      <button aria-pressed="false" data-title="卖出 · 重新判断" data-text="如果续约率持续下降，先核实客户流失原因。区分短期扰动和竞争优势消失，再判断继续持有、减仓还是退出。">卖出<small>何时减仓或退出</small></button>
+      <button aria-pressed="false" data-title="复盘 · 修订我的原则" data-text="回看决策记录。如果当初只看收入、忽略回款，就在下一次筛选中加一条检查：收入增长是否有现金流支持？">复盘<small>哪里判断错了</small></button>
+    </div>
+    <div class="loop">↶　把复盘结论写回投资原则和不为清单，用于下一次选股</div>
+    <div class="result" aria-live="polite">
+      <div><small id="focus"></small><h3 id="question"></h3><p id="evidence"></p></div>
+      <div><small id="stage"></small><p id="decision"></p></div>
+    </div>
+  </div>
+  <p class="note">投资方法示例 · 大师理念由公开资料提炼，模拟标的仅用于说明判断过程，买卖由你决定。</p>
+</div>
+</section>
+<section id="app" class="showcase">
+<div class="wrap">
+  <div class="label">03　/　桌面端实览</div>
+  <h2>从投资心法到持仓复盘</h2>
+
+  <div class="gallery" role="group" aria-label="客户端截图浏览">
+    <div class="gallery-stage">
+      <button class="gallery-arrow gallery-prev" type="button" aria-label="上一张" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+      <div class="gallery-track">
+        <div class="gallery-slide is-current"><button class="preview" type="button" aria-label="放大截图：北极星"><img src="home.webp" alt="北极星界面" width="2010" height="1440" loading="lazy" draggable="false"></button></div>
+        <div class="gallery-slide is-neighbor"><button class="preview" type="button" tabindex="-1" aria-label="查看截图：投资心法"><img src="principles.webp" alt="投资心法界面" width="2010" height="1440" loading="lazy" draggable="false"></button></div>
+        <div class="gallery-slide"><button class="preview" type="button" tabindex="-1" aria-label="查看截图：不为清单"><img src="avoid.webp" alt="不为清单界面" width="2010" height="1440" loading="lazy" draggable="false"></button></div>
+        <div class="gallery-slide"><button class="preview" type="button" tabindex="-1" aria-label="查看截图：情绪雷达"><img src="radar.webp" alt="情绪雷达界面" width="2010" height="1440" loading="lazy" draggable="false"></button></div>
+        <div class="gallery-slide"><button class="preview" type="button" tabindex="-1" aria-label="查看截图：持仓列表"><img src="list.webp" alt="持仓列表界面" width="2010" height="1440" loading="lazy" draggable="false"></button></div>
+        <div class="gallery-slide"><button class="preview" type="button" tabindex="-1" aria-label="查看截图：持仓分析"><img src="analysis.webp" alt="持仓分析界面" width="2010" height="1440" loading="lazy" draggable="false"></button></div>
+        <div class="gallery-slide"><button class="preview" type="button" tabindex="-1" aria-label="查看截图：科技精选"><img src="feed.webp" alt="科技精选界面" width="2010" height="1440" loading="lazy" draggable="false"></button></div>
+      </div>
+      <button class="gallery-arrow gallery-next" type="button" aria-label="下一张" aria-disabled="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+    </div>
+    <p id="shot-status" aria-live="polite"><strong id="shot-title">北极星</strong><span id="shot-count">1 / 7</span></p>
+    <p id="caption">从大师的核心观点中，提炼自己的持仓检查清单。</p>
+    <p class="gallery-hint">左右滑动，或点击两侧箭头切换</p>
+    <div class="choices" role="group" aria-label="选择界面">
+      <button type="button" aria-pressed="true" data-image="home" data-info="从大师的核心观点中，提炼自己的持仓检查清单。">北极星</button>
+      <button type="button" aria-pressed="false" data-image="principles" data-info="把你看重的商业模式、竞争优势和安全边际写成自己的投资原则。">投资心法</button>
+      <button type="button" aria-pressed="false" data-image="avoid" data-info="把「看不懂不买」「不追涨」写进清单，复盘时逐条对照。">不为清单</button>
+      <button type="button" aria-pressed="false" data-image="radar" data-info="对照市场情绪和板块变化，区分市场波动与自己的判断。">情绪雷达</button>
+      <button type="button" aria-pressed="false" data-image="list" data-info="通过截图导入持仓，核对成本、市值和仓位。">持仓列表</button>
+      <button type="button" aria-pressed="false" data-image="analysis" data-info="六笔模拟持仓，一眼看清行业分布。">持仓分析</button>
+      <button type="button" aria-pressed="false" data-image="feed" data-info="按主题浏览科技访谈与行业动态，为下一次研究收集线索。">科技精选</button>
+    </div>
+  </div>
+  <p class="meta">客户端截图 · 账户、持仓与个人准则为演示内容，行情与资讯为历史快照。</p>
+</div></section>
+</main>
+<footer><span>仅供个人研究与记录，不构成投资建议。</span><a href="https://beian.miit.gov.cn/" rel="noopener">冀ICP备2021022256号-2</a></footer>
+<aside id="download" aria-label="下载 Just Value">
+  <div class="download-brand">
+    <img src="icon.svg" width="32" height="32" alt="">
+    <strong>Just Value</strong>
+    <span class="meta" id="version">桌面端 · 最新版</span>
+  </div>
+  <div class="download-actions">
+    <a href="https://img.keepthinking.me/download/value/just-value-macos-latest.dmg">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.2 1c.1 1.4-.6 2.9-1.4 3.8-.9 1-2.2 1.7-3.6 1.6-.1-1.4.6-2.7 1.5-3.7C14.6 1.8 16 1.1 17.2 1ZM20.8 8.6c-3.6 2-3.1 7.2.5 8.6-.6 1.6-1.4 3-2.5 4.4-1.8 2.4-3.4.8-5.8.8-2.5 0-4.1 1.8-5.9-.6C3.7 17.5 2 10.4 6 7.6c2.5-1.8 4.7-.4 6.7.1 2.3-.7 5.3-2.4 8.1.9Z"/></svg>
+      <span>下载 macOS<small>Apple 芯片 · DMG</small></span>
+    </a>
+    <a href="https://img.keepthinking.me/download/value/just-value-windows-latest.exe">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 4l9-1.3V11H1zm10.5-1.5L23 1v10H11.5zM1 12.5h9v8.8L1 20zm10.5 0H23V23l-11.5-1.5z"/></svg>
+      <span>下载 Windows<small>64 位 x64 · EXE</small></span>
+    </a>
+  </div>
+</aside>
+<dialog aria-label="截图大图"><button>关闭 ×</button><img alt=""></dialog>
+<script src="page.js"></script>
+</body></html>
